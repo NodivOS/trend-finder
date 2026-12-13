@@ -54,6 +54,14 @@ td:first-child{color:var(--mute);width:46%}
 .note{color:var(--mute);font-size:13px;margin:8px 0}
 .empty{text-align:center;color:var(--mute);padding:40px 10px}
 h2{font:700 15px/1.2 inherit;margin:20px 0 8px;text-transform:uppercase;letter-spacing:.7px;color:var(--mute)}
+.brief .verdict{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;padding:3px 7px;border-radius:5px;color:var(--bg)}
+.v-pursue{background:var(--accent)}.v-watch{background:var(--warn)}.v-skip{background:var(--watch)}
+.brief h3{font-size:16.5px;margin:0 0 4px}
+.brief .sec{margin-top:10px}
+.brief .sec b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.6px;color:var(--mute);margin-bottom:2px}
+.brief ol{padding-left:18px;margin:4px 0 0}
+.brief ol a{color:var(--accent);text-decoration:none;font-size:13.5px}
+.tabs{display:flex;gap:6px;margin:6px 0 10px}
 </style>
 </head>
 <body>
@@ -63,6 +71,9 @@ h2{font:700 15px/1.2 inherit;margin:20px 0 8px;text-transform:uppercase;letter-s
     <div class="sub" id="asof">Loading</div>
     <div class="status" id="status"></div>
   </header>
+  <div class="tabs" id="tabs"></div>
+  <div id="briefs"></div>
+  <div id="trendsview">
   <div class="search">
     <input type="search" id="q" placeholder="Search any topic" autocomplete="off" enterkeyhint="search">
     <button id="go">Look up</button>
@@ -72,6 +83,7 @@ h2{font:700 15px/1.2 inherit;margin:20px 0 8px;text-transform:uppercase;letter-s
   <div id="live"></div>
   <div id="list"></div>
   <div id="backtest"></div>
+  </div>
   <p class="note">The score measures how strong the evidence is that attention is rising and holding. It does not predict financial return or tell you what a trend means. Read the sources before acting.</p>
 </div>
 <script>
@@ -246,7 +258,47 @@ function showBacktest(b) {
   c.appendChild(t); c.appendChild(el("div", "note", "Wikipedia data only. " + b.definition + ".")); host.appendChild(c);
 }
 
+
+let BRIEFS = null, view = "briefs";
+function setView(v) {
+  view = v; $("briefs").style.display = v === "briefs" ? "" : "none"; $("trendsview").style.display = v === "trends" ? "" : "none";
+  const t = $("tabs"); t.replaceChildren();
+  [["briefs", "Research"], ["trends", "Raw trends"]].forEach(([k, label]) => { const b = el("button", "chip" + (k === v ? " on" : ""), label); b.addEventListener("click", () => setView(k)); t.appendChild(b); });
+}
+function sec(host, label, text) { if (!text) return; const d = el("div", "sec"); d.appendChild(el("b", null, label)); d.appendChild(el("div", null, text)); host.appendChild(d); }
+function renderBriefs() {
+  const host = $("briefs"); host.replaceChildren();
+  if (!BRIEFS) { host.appendChild(el("div", "empty", "No research briefs yet. The weekly research task has not run.")); return; }
+  host.appendChild(el("div", "note", "Week of " + BRIEFS.week_of + ". " + (BRIEFS.method || "")));
+  BRIEFS.items.forEach(it => {
+    const c = el("div", "card brief"), top = el("div");
+    top.style.cursor = "pointer";
+    top.appendChild(el("h3", null, it.title));
+    const r = el("div", "row");
+    r.appendChild(el("span", "verdict v-" + it.verdict, it.verdict));
+    r.appendChild(el("span", "tag", it.confidence + " confidence"));
+    (it.kinds || []).forEach(k => r.appendChild(el("span", "tag", k)));
+    if (it.time_horizon) r.appendChild(el("span", "tag", it.time_horizon));
+    top.appendChild(r);
+    sec(top, "Signal", it.signal);
+    c.appendChild(top);
+    const d = el("div", "detail");
+    sec(d, "What is happening", it.what_is_happening);
+    sec(d, "Why", it.why);
+    sec(d, "Product angle", it.product_angle);
+    sec(d, "Investing angle", it.investing_angle);
+    sec(d, "Case against", it.case_against);
+    const ol = el("ol");
+    (it.sources || []).forEach(s => { if (!/^https:\/\//.test(s.url || "")) return; const li = el("li"), a = el("a", null, s.title); a.href = s.url; a.target = "_blank"; a.rel = "noopener"; li.appendChild(a); ol.appendChild(li); });
+    const ss = el("div", "sec"); ss.appendChild(el("b", null, "Sources")); ss.appendChild(ol); d.appendChild(ss);
+    c.appendChild(d);
+    top.addEventListener("click", () => c.classList.toggle("open"));
+    host.appendChild(c);
+  });
+}
 async function init() {
+  try { BRIEFS = await getJSON("data/briefs/latest.json"); } catch (e) { BRIEFS = null; }
+  renderBriefs(); setView(BRIEFS ? "briefs" : "trends");
   try { DATA = await getJSON("data/trends.json"); } catch (e) { DATA = null; }
   try { INDEX = await getJSON("data/index.json"); } catch (e) {}
   if (DATA) {
