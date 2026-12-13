@@ -1,0 +1,2906 @@
+{
+ "generated_at": "2026-12-13T16:06:30+00:00",
+ "dates": [
+  "2026-10-25",
+  "2026-10-18",
+  "2026-10-11",
+  "2026-10-04",
+  "2026-09-27",
+  "2026-09-20",
+  "2026-09-13",
+  "2026-09-06"
+ ],
+ "definition": "held = average views 15 to 42 days later still at least 1.3x the earlier baseline",
+ "strict_rule": {
+  "count": 225,
+  "held": 189,
+  "hit_rate": 0.84
+ },
+ "rejected_by_rule": {
+  "count": 135,
+  "held": 99,
+  "hit_rate": 0.733
+ },
+ "rows": [
+  {
+   "title": "Tom_Skerritt",
+   "date": "2026-10-25",
+   "flagged": false,
+   "velocity": 65.33,
+   "held": true,
+   "after_ratio": 1.47
+  },
+  {
+   "title": "Kim_Jong_Un",
+   "date": "2026-10-25",
+   "flagged": false,
+   "velocity": 21.88,
+   "held": true,
+   "after_ratio": 1.79
+  },
+  {
+   "title": "Jailer_2",
+   "date": "2026-10-25",
+   "flagged": true,
+   "velocity": 68.67,
+   "held": true,
+   "after_ratio": 11.09
+  },
+  {
+   "title": "Helen_Haines",
+   "date": "2026-10-25",
+   "flagged": true,
+   "velocity": 3737.89,
+   "held": true,
+   "after_ratio": 33.58
+  },
+  {
+   "title": "Amy_Acton",
+   "date": "2026-10-25",
+   "flagged": true,
+   "velocity": 32.88,
+   "held": true,
+   "after_ratio": 2.09
+  },
+  {
+   "title": "PHP2Shell",
+   "date": "2026-10-25",
+   "flagged": false,
+   "velocity": 73803.86,
+   "held": true,
+   "after_ratio": 1074.61
+  },
+  {
+   "title": "John_Anderson_(singer)",
+   "date": "2026-10-25",
+   "flagged": false,
+   "velocity": 169.07,
+   "held": true,
+   "after_ratio": 6.27
+  },
+  {
+   "title": "Vivek_Ramaswamy",
+   "date": "2026-10-25",
+   "flagged": true,
+   "velocity": 17.25,
+   "held": false,
+   "after_ratio": 1.15
+  },
+  {
+   "title": "Crystal_Lake_(TV_series)",
+   "date": "2026-10-25",
+   "flagged": true,
+   "velocity": 53.76,
+   "held": true,
+   "after_ratio": 5.13
+  },
+  {
+   "title": "Aberfan_disaster",
+   "date": "2026-10-25",
+   "flagged": true,
+   "velocity": 29.62,
+   "held": false,
+   "after_ratio": 0.89
+  },
+  {
+   "title": "Ilhan_Omar",
+   "date": "2026-10-25",
+   "flagged": true,
+   "velocity": 20.41,
+   "held": true,
+   "after_ratio": 1.96
+  },
+  {
+   "title": "Call_of_Duty:_Modern_Warfare_4",
+   "date": "2026-10-25",
+   "flagged": true,
+   "velocity": 22.88,
+   "held": true,
+   "after_ratio": 1.79
+  },
+  {
+   "title": "BioWare",
+   "date": "2026-10-25",
+   "flagged": false,
+   "velocity": 84.34,
+   "held": true,
+   "after_ratio": 2.26
+  },
+  {
+   "title": "Barbara_Palvin",
+   "date": "2026-10-25",
+   "flagged": false,
+   "velocity": 23.05,
+   "held": false,
+   "after_ratio": 0.84
+  },
+  {
+   "title": "Wildwood_(film)",
+   "date": "2026-10-25",
+   "flagged": true,
+   "velocity": 13.76,
+   "held": true,
+   "after_ratio": 5.59
+  },
+  {
+   "title": "Billy_Evans_(businessman)",
+   "date": "2026-10-25",
+   "flagged": false,
+   "velocity": 50608.14,
+   "held": true,
+   "after_ratio": 40894.93
+  },
+  {
+   "title": "The_Diplomat_(American_TV_series)",
+   "date": "2026-10-25",
+   "flagged": false,
+   "velocity": 12.98,
+   "held": true,
+   "after_ratio": 3.45
+  },
+  {
+   "title": "Clayface_(film)",
+   "date": "2026-10-25",
+   "flagged": true,
+   "velocity": 28.91,
+   "held": true,
+   "after_ratio": 4.29
+  },
+  {
+   "title": "India_at_the_2026_Asian_Para_Games",
+   "date": "2026-10-25",
+   "flagged": true,
+   "velocity": 420.32,
+   "held": false,
+   "after_ratio": 0.74
+  },
+  {
+   "title": "Wicker_(film)",
+   "date": "2026-10-25",
+   "flagged": false,
+   "velocity": 11.23,
+   "held": true,
+   "after_ratio": 4.32
+  },
+  {
+   "title": "Osiris",
+   "date": "2026-10-25",
+   "flagged": true,
+   "velocity": 32.29,
+   "held": true,
+   "after_ratio": 2.24
+  },
+  {
+   "title": "UFC_333",
+   "date": "2026-10-25",
+   "flagged": false,
+   "velocity": 17.57,
+   "held": false,
+   "after_ratio": 0.53
+  },
+  {
+   "title": "2026_French_student_protests",
+   "date": "2026-10-25",
+   "flagged": true,
+   "velocity": 43486.43,
+   "held": true,
+   "after_ratio": 592.5
+  },
+  {
+   "title": "Dylan_Sprouse",
+   "date": "2026-10-25",
+   "flagged": false,
+   "velocity": 14.09,
+   "held": false,
+   "after_ratio": 1.18
+  },
+  {
+   "title": "2026_Serbian_parliamentary_election",
+   "date": "2026-10-25",
+   "flagged": false,
+   "velocity": 1818.32,
+   "held": true,
+   "after_ratio": 108.28
+  },
+  {
+   "title": "Below_(miniseries)",
+   "date": "2026-10-25",
+   "flagged": true,
+   "velocity": 48.27,
+   "held": true,
+   "after_ratio": 8.23
+  },
+  {
+   "title": "Mike_Tyson",
+   "date": "2026-10-25",
+   "flagged": true,
+   "velocity": 5.64,
+   "held": true,
+   "after_ratio": 1.63
+  },
+  {
+   "title": "Tenzing_Norgay",
+   "date": "2026-10-25",
+   "flagged": true,
+   "velocity": 23.32,
+   "held": true,
+   "after_ratio": 4.02
+  },
+  {
+   "title": "Katie_Zacharia",
+   "date": "2026-10-25",
+   "flagged": true,
+   "velocity": 37512.86,
+   "held": true,
+   "after_ratio": 4364.04
+  },
+  {
+   "title": "T\u00e9a_Leoni",
+   "date": "2026-10-25",
+   "flagged": true,
+   "velocity": 7.82,
+   "held": true,
+   "after_ratio": 1.64
+  },
+  {
+   "title": "Lawrence_Bishnoi",
+   "date": "2026-10-25",
+   "flagged": true,
+   "velocity": 27.07,
+   "held": false,
+   "after_ratio": 1.21
+  },
+  {
+   "title": "PHP",
+   "date": "2026-10-25",
+   "flagged": false,
+   "velocity": 50.79,
+   "held": true,
+   "after_ratio": 1.53
+  },
+  {
+   "title": "Richard_Riehle",
+   "date": "2026-10-25",
+   "flagged": false,
+   "velocity": 84.61,
+   "held": true,
+   "after_ratio": 2.16
+  },
+  {
+   "title": "H3h3Productions",
+   "date": "2026-10-25",
+   "flagged": false,
+   "velocity": 81.16,
+   "held": true,
+   "after_ratio": 10.88
+  },
+  {
+   "title": "RJ_Mitte",
+   "date": "2026-10-25",
+   "flagged": true,
+   "velocity": 18.66,
+   "held": true,
+   "after_ratio": 4.36
+  },
+  {
+   "title": "Kylie_Jenner",
+   "date": "2026-10-25",
+   "flagged": false,
+   "velocity": 5.24,
+   "held": false,
+   "after_ratio": 1.11
+  },
+  {
+   "title": "The_Terminal_List",
+   "date": "2026-10-25",
+   "flagged": true,
+   "velocity": 10.86,
+   "held": true,
+   "after_ratio": 3.05
+  },
+  {
+   "title": "Cyberpunk:_Edgerunners_2",
+   "date": "2026-10-25",
+   "flagged": true,
+   "velocity": 48.01,
+   "held": true,
+   "after_ratio": 4.34
+  },
+  {
+   "title": "Como_1907",
+   "date": "2026-10-25",
+   "flagged": false,
+   "velocity": 5.96,
+   "held": false,
+   "after_ratio": 0.73
+  },
+  {
+   "title": "Street_Fighter_(2026_film)",
+   "date": "2026-10-25",
+   "flagged": false,
+   "velocity": 17.41,
+   "held": true,
+   "after_ratio": 3.13
+  },
+  {
+   "title": "Alexander_Volkanovski",
+   "date": "2026-10-25",
+   "flagged": true,
+   "velocity": 12.55,
+   "held": false,
+   "after_ratio": 0.88
+  },
+  {
+   "title": "The_Devils_(film)",
+   "date": "2026-10-25",
+   "flagged": true,
+   "velocity": 11.64,
+   "held": true,
+   "after_ratio": 2.55
+  },
+  {
+   "title": "Avatar:_Seven_Havens",
+   "date": "2026-10-25",
+   "flagged": true,
+   "velocity": 9.33,
+   "held": true,
+   "after_ratio": 1.65
+  },
+  {
+   "title": "Tim_Daly",
+   "date": "2026-10-25",
+   "flagged": true,
+   "velocity": 7.86,
+   "held": true,
+   "after_ratio": 1.44
+  },
+  {
+   "title": "Ainsley_Earhardt",
+   "date": "2026-10-25",
+   "flagged": false,
+   "velocity": 24.74,
+   "held": false,
+   "after_ratio": 1.13
+  },
+  {
+   "title": "RJ_Mitte",
+   "date": "2026-10-18",
+   "flagged": true,
+   "velocity": 350.4,
+   "held": true,
+   "after_ratio": 5.16
+  },
+  {
+   "title": "Katie_Zacharia",
+   "date": "2026-10-18",
+   "flagged": false,
+   "velocity": 500790.57,
+   "held": true,
+   "after_ratio": 5654.25
+  },
+  {
+   "title": "Jailer_2",
+   "date": "2026-10-18",
+   "flagged": true,
+   "velocity": 65.1,
+   "held": true,
+   "after_ratio": 17.24
+  },
+  {
+   "title": "Selma_Blair",
+   "date": "2026-10-18",
+   "flagged": false,
+   "velocity": 62.64,
+   "held": true,
+   "after_ratio": 1.6
+  },
+  {
+   "title": "Carrie_(miniseries)",
+   "date": "2026-10-18",
+   "flagged": true,
+   "velocity": 63.62,
+   "held": false,
+   "after_ratio": 0.58
+  },
+  {
+   "title": "Below_(miniseries)",
+   "date": "2026-10-18",
+   "flagged": true,
+   "velocity": 122.86,
+   "held": true,
+   "after_ratio": 12.26
+  },
+  {
+   "title": "Kimberly_Guilfoyle",
+   "date": "2026-10-18",
+   "flagged": true,
+   "velocity": 70.03,
+   "held": true,
+   "after_ratio": 1.94
+  },
+  {
+   "title": "Nidal_Hasan",
+   "date": "2026-10-18",
+   "flagged": true,
+   "velocity": 94.52,
+   "held": true,
+   "after_ratio": 4.86
+  },
+  {
+   "title": "Karoline_Leavitt",
+   "date": "2026-10-18",
+   "flagged": true,
+   "velocity": 14.19,
+   "held": false,
+   "after_ratio": 0.87
+  },
+  {
+   "title": "Ilhan_Omar",
+   "date": "2026-10-18",
+   "flagged": false,
+   "velocity": 26.11,
+   "held": true,
+   "after_ratio": 3.75
+  },
+  {
+   "title": "VisionQuest",
+   "date": "2026-10-18",
+   "flagged": false,
+   "velocity": 14.55,
+   "held": true,
+   "after_ratio": 9.18
+  },
+  {
+   "title": "Animals_(2026_film)",
+   "date": "2026-10-18",
+   "flagged": true,
+   "velocity": 35.79,
+   "held": true,
+   "after_ratio": 3.5
+  },
+  {
+   "title": "Street_Fighter_(2026_film)",
+   "date": "2026-10-18",
+   "flagged": false,
+   "velocity": 24.55,
+   "held": true,
+   "after_ratio": 3.47
+  },
+  {
+   "title": "Drishyam:_The_Conclusion",
+   "date": "2026-10-18",
+   "flagged": true,
+   "velocity": 62316.29,
+   "held": true,
+   "after_ratio": 18827.57
+  },
+  {
+   "title": "Shane_Gillis",
+   "date": "2026-10-18",
+   "flagged": false,
+   "velocity": 7.22,
+   "held": false,
+   "after_ratio": 0.68
+  },
+  {
+   "title": "Josie_Totah",
+   "date": "2026-10-18",
+   "flagged": true,
+   "velocity": 62.15,
+   "held": true,
+   "after_ratio": 4.74
+  },
+  {
+   "title": "Neha_Bora",
+   "date": "2026-10-18",
+   "flagged": true,
+   "velocity": 21.76,
+   "held": false,
+   "after_ratio": 0.82
+  },
+  {
+   "title": "East_of_Eden_(2026_miniseries)",
+   "date": "2026-10-18",
+   "flagged": true,
+   "velocity": 38.36,
+   "held": true,
+   "after_ratio": 9.27
+  },
+  {
+   "title": "Kaviya_Maran",
+   "date": "2026-10-18",
+   "flagged": false,
+   "velocity": 44.51,
+   "held": true,
+   "after_ratio": 18.57
+  },
+  {
+   "title": "Crystal_Lake_(TV_series)",
+   "date": "2026-10-18",
+   "flagged": true,
+   "velocity": 55.57,
+   "held": true,
+   "after_ratio": 8.49
+  },
+  {
+   "title": "Love_of_Your_Life_(film)",
+   "date": "2026-10-18",
+   "flagged": false,
+   "velocity": 38.26,
+   "held": true,
+   "after_ratio": 5.79
+  },
+  {
+   "title": "Mike_Tyson",
+   "date": "2026-10-18",
+   "flagged": false,
+   "velocity": 6.35,
+   "held": true,
+   "after_ratio": 1.93
+  },
+  {
+   "title": "Deva_(composer)",
+   "date": "2026-10-18",
+   "flagged": false,
+   "velocity": 119.37,
+   "held": true,
+   "after_ratio": 2.3
+  },
+  {
+   "title": "White_House_Press_Secretary",
+   "date": "2026-10-18",
+   "flagged": true,
+   "velocity": 43.57,
+   "held": true,
+   "after_ratio": 3.11
+  },
+  {
+   "title": "Susan_Dell",
+   "date": "2026-10-18",
+   "flagged": true,
+   "velocity": 9761.82,
+   "held": true,
+   "after_ratio": 852.96
+  },
+  {
+   "title": "Imran_Khan_(film_actor)",
+   "date": "2026-10-18",
+   "flagged": false,
+   "velocity": 41.76,
+   "held": false,
+   "after_ratio": 1.21
+  },
+  {
+   "title": "Anirudh_Ravichander",
+   "date": "2026-10-18",
+   "flagged": false,
+   "velocity": 13.99,
+   "held": true,
+   "after_ratio": 7.0
+  },
+  {
+   "title": "Russell_Brand",
+   "date": "2026-10-18",
+   "flagged": false,
+   "velocity": 11.33,
+   "held": true,
+   "after_ratio": 48.51
+  },
+  {
+   "title": "Unparliamentary_language",
+   "date": "2026-10-18",
+   "flagged": false,
+   "velocity": 614.07,
+   "held": true,
+   "after_ratio": 2.97
+  },
+  {
+   "title": "Anthony_Scaramucci",
+   "date": "2026-10-18",
+   "flagged": true,
+   "velocity": 32.45,
+   "held": true,
+   "after_ratio": 2.1
+  },
+  {
+   "title": "Avatar:_Seven_Havens",
+   "date": "2026-10-18",
+   "flagged": true,
+   "velocity": 12.04,
+   "held": true,
+   "after_ratio": 2.91
+  },
+  {
+   "title": "Call_of_Duty:_Modern_Warfare_4",
+   "date": "2026-10-18",
+   "flagged": true,
+   "velocity": 14.64,
+   "held": true,
+   "after_ratio": 2.57
+  },
+  {
+   "title": "Luis_Moncada",
+   "date": "2026-10-18",
+   "flagged": false,
+   "velocity": 3154.27,
+   "held": true,
+   "after_ratio": 97.17
+  },
+  {
+   "title": "Milwaukee_Brewers",
+   "date": "2026-10-18",
+   "flagged": true,
+   "velocity": 22.84,
+   "held": true,
+   "after_ratio": 1.55
+  },
+  {
+   "title": "Carrie_(1976_film)",
+   "date": "2026-10-18",
+   "flagged": true,
+   "velocity": 15.89,
+   "held": true,
+   "after_ratio": 2.44
+  },
+  {
+   "title": "Summer_H._Howell",
+   "date": "2026-10-18",
+   "flagged": true,
+   "velocity": 65.81,
+   "held": true,
+   "after_ratio": 8.56
+  },
+  {
+   "title": "East_of_Eden_(novel)",
+   "date": "2026-10-18",
+   "flagged": true,
+   "velocity": 17.51,
+   "held": true,
+   "after_ratio": 4.44
+  },
+  {
+   "title": "Jennifer_Meyer",
+   "date": "2026-10-18",
+   "flagged": false,
+   "velocity": 12.97,
+   "held": false,
+   "after_ratio": 0.42
+  },
+  {
+   "title": "Jailer_(2023_Tamil_film)",
+   "date": "2026-10-18",
+   "flagged": true,
+   "velocity": 19.79,
+   "held": true,
+   "after_ratio": 4.69
+  },
+  {
+   "title": "Kalanithi_Maran",
+   "date": "2026-10-18",
+   "flagged": false,
+   "velocity": 26.97,
+   "held": true,
+   "after_ratio": 9.95
+  },
+  {
+   "title": "Christopher_Coke",
+   "date": "2026-10-18",
+   "flagged": false,
+   "velocity": 144.27,
+   "held": true,
+   "after_ratio": 1.74
+  },
+  {
+   "title": "Bigg_Boss_(Hindi_TV_series)_season_20",
+   "date": "2026-10-18",
+   "flagged": true,
+   "velocity": 102.44,
+   "held": true,
+   "after_ratio": 33.7
+  },
+  {
+   "title": "Josh_Hartnett",
+   "date": "2026-10-18",
+   "flagged": true,
+   "velocity": 10.11,
+   "held": true,
+   "after_ratio": 1.59
+  },
+  {
+   "title": "Miranda_Hart",
+   "date": "2026-10-18",
+   "flagged": true,
+   "velocity": 24.96,
+   "held": true,
+   "after_ratio": 3.16
+  },
+  {
+   "title": "WrestleDream_(2026)",
+   "date": "2026-10-18",
+   "flagged": false,
+   "velocity": 84.7,
+   "held": true,
+   "after_ratio": 2.28
+  },
+  {
+   "title": "Nana_Patekar",
+   "date": "2026-10-11",
+   "flagged": false,
+   "velocity": 219.93,
+   "held": true,
+   "after_ratio": 1.56
+  },
+  {
+   "title": "Nidal_Hasan",
+   "date": "2026-10-11",
+   "flagged": true,
+   "velocity": 436.81,
+   "held": true,
+   "after_ratio": 6.18
+  },
+  {
+   "title": "Mike_Ditka",
+   "date": "2026-10-11",
+   "flagged": false,
+   "velocity": 219.66,
+   "held": true,
+   "after_ratio": 2.87
+  },
+  {
+   "title": "Drishyam:_The_Conclusion",
+   "date": "2026-10-11",
+   "flagged": true,
+   "velocity": 135048.29,
+   "held": true,
+   "after_ratio": 15270.54
+  },
+  {
+   "title": "East_of_Eden_(2026_miniseries)",
+   "date": "2026-10-11",
+   "flagged": true,
+   "velocity": 84.83,
+   "held": true,
+   "after_ratio": 11.96
+  },
+  {
+   "title": "Steve_Gleason",
+   "date": "2026-10-11",
+   "flagged": false,
+   "velocity": 71.4,
+   "held": false,
+   "after_ratio": 1.24
+  },
+  {
+   "title": "2009_Fort_Hood_shooting",
+   "date": "2026-10-11",
+   "flagged": true,
+   "velocity": 229.1,
+   "held": true,
+   "after_ratio": 3.13
+  },
+  {
+   "title": "Navi_Pillay",
+   "date": "2026-10-11",
+   "flagged": false,
+   "velocity": 2235.83,
+   "held": true,
+   "after_ratio": 26.09
+  },
+  {
+   "title": "Carrie_(miniseries)",
+   "date": "2026-10-11",
+   "flagged": true,
+   "velocity": 67.92,
+   "held": false,
+   "after_ratio": 1.27
+  },
+  {
+   "title": "Jeffrey_Archer",
+   "date": "2026-10-11",
+   "flagged": false,
+   "velocity": 83.85,
+   "held": true,
+   "after_ratio": 1.87
+  },
+  {
+   "title": "East_of_Eden_(novel)",
+   "date": "2026-10-11",
+   "flagged": true,
+   "velocity": 42.22,
+   "held": true,
+   "after_ratio": 6.1
+  },
+  {
+   "title": "Anne_Carson",
+   "date": "2026-10-11",
+   "flagged": false,
+   "velocity": 284.03,
+   "held": true,
+   "after_ratio": 6.34
+  },
+  {
+   "title": "Eva_Marie_Saint",
+   "date": "2026-10-11",
+   "flagged": false,
+   "velocity": 36.52,
+   "held": true,
+   "after_ratio": 1.43
+  },
+  {
+   "title": "Below_(miniseries)",
+   "date": "2026-10-11",
+   "flagged": true,
+   "velocity": 106.59,
+   "held": true,
+   "after_ratio": 16.93
+  },
+  {
+   "title": "2024_Cornell_University_rape_allegations",
+   "date": "2026-10-11",
+   "flagged": true,
+   "velocity": 62066.14,
+   "held": true,
+   "after_ratio": 4944.29
+  },
+  {
+   "title": "Bella_Ramsey",
+   "date": "2026-10-11",
+   "flagged": true,
+   "velocity": 13.21,
+   "held": false,
+   "after_ratio": 1.19
+  },
+  {
+   "title": "Jim_Bakker",
+   "date": "2026-10-11",
+   "flagged": false,
+   "velocity": 54.42,
+   "held": true,
+   "after_ratio": 3.45
+  },
+  {
+   "title": "2026_Brazilian_general_election",
+   "date": "2026-10-11",
+   "flagged": false,
+   "velocity": 21.42,
+   "held": true,
+   "after_ratio": 10.09
+  },
+  {
+   "title": "Karl_Deisseroth",
+   "date": "2026-10-11",
+   "flagged": true,
+   "velocity": 1137.74,
+   "held": true,
+   "after_ratio": 13.87
+  },
+  {
+   "title": "Christa_Pike",
+   "date": "2026-10-11",
+   "flagged": true,
+   "velocity": 30.12,
+   "held": true,
+   "after_ratio": 1.43
+  },
+  {
+   "title": "Freddie_Jackson",
+   "date": "2026-10-11",
+   "flagged": false,
+   "velocity": 226.35,
+   "held": true,
+   "after_ratio": 2.65
+  },
+  {
+   "title": "Josh_Hartnett",
+   "date": "2026-10-11",
+   "flagged": true,
+   "velocity": 11.01,
+   "held": true,
+   "after_ratio": 2.25
+  },
+  {
+   "title": "Animals_(2026_film)",
+   "date": "2026-10-11",
+   "flagged": true,
+   "velocity": 26.55,
+   "held": true,
+   "after_ratio": 4.5
+  },
+  {
+   "title": "Michael_Dell",
+   "date": "2026-10-11",
+   "flagged": false,
+   "velocity": 42.24,
+   "held": true,
+   "after_ratio": 2.0
+  },
+  {
+   "title": "Jalon_Daniels",
+   "date": "2026-10-11",
+   "flagged": false,
+   "velocity": 137.8,
+   "held": true,
+   "after_ratio": 1.38
+  },
+  {
+   "title": "Robert_Kelker-Kelly",
+   "date": "2026-10-11",
+   "flagged": false,
+   "velocity": 761.7,
+   "held": true,
+   "after_ratio": 18.37
+  },
+  {
+   "title": "Michael_Douglas",
+   "date": "2026-10-11",
+   "flagged": false,
+   "velocity": 8.37,
+   "held": true,
+   "after_ratio": 2.04
+  },
+  {
+   "title": "Margaret_Hamilton_(software_engineer)",
+   "date": "2026-10-11",
+   "flagged": false,
+   "velocity": 78.45,
+   "held": true,
+   "after_ratio": 1.49
+  },
+  {
+   "title": "Catherine_Zeta-Jones",
+   "date": "2026-10-11",
+   "flagged": true,
+   "velocity": 7.8,
+   "held": true,
+   "after_ratio": 1.77
+  },
+  {
+   "title": "Pneumonic_plague",
+   "date": "2026-10-11",
+   "flagged": false,
+   "velocity": 108.48,
+   "held": false,
+   "after_ratio": 1.1
+  },
+  {
+   "title": "Neha_Bora",
+   "date": "2026-10-11",
+   "flagged": true,
+   "velocity": 16.14,
+   "held": false,
+   "after_ratio": 1.21
+  },
+  {
+   "title": "Katie_Zacharia",
+   "date": "2026-10-11",
+   "flagged": false,
+   "velocity": 34264.0,
+   "held": true,
+   "after_ratio": 7851.14
+  },
+  {
+   "title": "Dhruv_Rathee",
+   "date": "2026-10-11",
+   "flagged": false,
+   "velocity": 56.82,
+   "held": false,
+   "after_ratio": 1.05
+  },
+  {
+   "title": "Nana_Patekar_filmography",
+   "date": "2026-10-11",
+   "flagged": false,
+   "velocity": 109.03,
+   "held": true,
+   "after_ratio": 1.78
+  },
+  {
+   "title": "Susan_Dell",
+   "date": "2026-10-11",
+   "flagged": false,
+   "velocity": 7395.3,
+   "held": true,
+   "after_ratio": 976.22
+  },
+  {
+   "title": "Jerry_Hall",
+   "date": "2026-10-11",
+   "flagged": true,
+   "velocity": 17.55,
+   "held": true,
+   "after_ratio": 2.78
+  },
+  {
+   "title": "John_A._Bennett",
+   "date": "2026-10-11",
+   "flagged": true,
+   "velocity": 213.48,
+   "held": true,
+   "after_ratio": 2.67
+  },
+  {
+   "title": "Kimberly_Guilfoyle",
+   "date": "2026-10-11",
+   "flagged": true,
+   "velocity": 23.35,
+   "held": true,
+   "after_ratio": 2.39
+  },
+  {
+   "title": "Hannah_Fry",
+   "date": "2026-10-11",
+   "flagged": true,
+   "velocity": 16.38,
+   "held": true,
+   "after_ratio": 4.61
+  },
+  {
+   "title": "The_Celebrity_Traitors_series_2",
+   "date": "2026-10-11",
+   "flagged": true,
+   "velocity": 37.85,
+   "held": true,
+   "after_ratio": 14.86
+  },
+  {
+   "title": "Karl_Bushby",
+   "date": "2026-10-11",
+   "flagged": false,
+   "velocity": 16.29,
+   "held": true,
+   "after_ratio": 9.77
+  },
+  {
+   "title": "Skydance_Corporation",
+   "date": "2026-10-11",
+   "flagged": false,
+   "velocity": 32617.0,
+   "held": true,
+   "after_ratio": 1306.36
+  },
+  {
+   "title": "The_Social_Reckoning",
+   "date": "2026-10-11",
+   "flagged": false,
+   "velocity": 13.04,
+   "held": false,
+   "after_ratio": 1.19
+  },
+  {
+   "title": "Other_Mommy",
+   "date": "2026-10-11",
+   "flagged": true,
+   "velocity": 24.1,
+   "held": true,
+   "after_ratio": 4.89
+  },
+  {
+   "title": "Dennis_Hastert",
+   "date": "2026-10-11",
+   "flagged": false,
+   "velocity": 64.42,
+   "held": true,
+   "after_ratio": 3.22
+  },
+  {
+   "title": "2026_Asian_Games_medal_table",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 82707.54,
+   "held": true,
+   "after_ratio": 161.64
+  },
+  {
+   "title": "India_at_the_2026_Asian_Games",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 101.48,
+   "held": false,
+   "after_ratio": 0.3
+  },
+  {
+   "title": "Christa_Pike",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 136.89,
+   "held": true,
+   "after_ratio": 1.99
+  },
+  {
+   "title": "Pac_(wrestler)",
+   "date": "2026-10-04",
+   "flagged": false,
+   "velocity": 589.44,
+   "held": true,
+   "after_ratio": 6.0
+  },
+  {
+   "title": "Case_Keenum",
+   "date": "2026-10-04",
+   "flagged": false,
+   "velocity": 402.55,
+   "held": true,
+   "after_ratio": 2.71
+  },
+  {
+   "title": "Drishyam:_The_Conclusion",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 128200.57,
+   "held": true,
+   "after_ratio": 21103.54
+  },
+  {
+   "title": "Cornell_7",
+   "date": "2026-10-04",
+   "flagged": false,
+   "velocity": 124466.14,
+   "held": true,
+   "after_ratio": 202.07
+  },
+  {
+   "title": "Gypsy-Rose_Blanchard",
+   "date": "2026-10-04",
+   "flagged": false,
+   "velocity": 28.72,
+   "held": true,
+   "after_ratio": 1.34
+  },
+  {
+   "title": "Aileen_Wuornos",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 21.91,
+   "held": true,
+   "after_ratio": 2.45
+  },
+  {
+   "title": "Bella_Ramsey",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 17.9,
+   "held": true,
+   "after_ratio": 1.45
+  },
+  {
+   "title": "2026_Asian_Games",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 53.52,
+   "held": false,
+   "after_ratio": 0.38
+  },
+  {
+   "title": "East_of_Eden_(2026_miniseries)",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 70.95,
+   "held": true,
+   "after_ratio": 17.14
+  },
+  {
+   "title": "Sebastian_Croft",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 91.18,
+   "held": true,
+   "after_ratio": 29.94
+  },
+  {
+   "title": "The_Paradise_(2026_Indian_film)",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 71266.57,
+   "held": true,
+   "after_ratio": 930.57
+  },
+  {
+   "title": "Richard_E._Grant",
+   "date": "2026-10-04",
+   "flagged": false,
+   "velocity": 24.5,
+   "held": true,
+   "after_ratio": 2.36
+  },
+  {
+   "title": "Chad_Lowe",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 57.68,
+   "held": true,
+   "after_ratio": 1.76
+  },
+  {
+   "title": "Ted_Kaczynski",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 30.78,
+   "held": true,
+   "after_ratio": 3.11
+  },
+  {
+   "title": "Monster:_The_Lizzie_Borden_Story",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 63959.43,
+   "held": true,
+   "after_ratio": 9469.5
+  },
+  {
+   "title": "Verity_(film)",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 28.34,
+   "held": true,
+   "after_ratio": 7.62
+  },
+  {
+   "title": "Lizzie_Borden",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 58.86,
+   "held": true,
+   "after_ratio": 7.72
+  },
+  {
+   "title": "Dennis_Haskins",
+   "date": "2026-10-04",
+   "flagged": false,
+   "velocity": 180.01,
+   "held": true,
+   "after_ratio": 2.16
+  },
+  {
+   "title": "Flydubai_Flight_1073",
+   "date": "2026-10-04",
+   "flagged": false,
+   "velocity": 56209.29,
+   "held": true,
+   "after_ratio": 1938.71
+  },
+  {
+   "title": "Dorothy_(film)",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 50366.0,
+   "held": true,
+   "after_ratio": 26901.43
+  },
+  {
+   "title": "Kate_Upton",
+   "date": "2026-10-04",
+   "flagged": false,
+   "velocity": 27.92,
+   "held": false,
+   "after_ratio": 1.04
+  },
+  {
+   "title": "Jerry_Hall",
+   "date": "2026-10-04",
+   "flagged": false,
+   "velocity": 24.81,
+   "held": true,
+   "after_ratio": 7.9
+  },
+  {
+   "title": "Digger_(2026_film)",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 24.57,
+   "held": true,
+   "after_ratio": 2.48
+  },
+  {
+   "title": "2026_Brazilian_general_election",
+   "date": "2026-10-04",
+   "flagged": false,
+   "velocity": 18.82,
+   "held": true,
+   "after_ratio": 16.87
+  },
+  {
+   "title": "Justin_Verlander",
+   "date": "2026-10-04",
+   "flagged": false,
+   "velocity": 23.2,
+   "held": false,
+   "after_ratio": 0.66
+  },
+  {
+   "title": "Esther_Rantzen",
+   "date": "2026-10-04",
+   "flagged": false,
+   "velocity": 114.27,
+   "held": true,
+   "after_ratio": 2.62
+  },
+  {
+   "title": "The_Celebrity_Traitors_series_2",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 49.33,
+   "held": true,
+   "after_ratio": 24.7
+  },
+  {
+   "title": "2026_FIFA_ASEAN_Cup",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 17.13,
+   "held": false,
+   "after_ratio": 0.23
+  },
+  {
+   "title": "The_Vvaan:_Force_of_the_Forrest",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 42003.57,
+   "held": true,
+   "after_ratio": 6105.0
+  },
+  {
+   "title": "UEFA_Nations_League",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 11.8,
+   "held": true,
+   "after_ratio": 1.95
+  },
+  {
+   "title": "Job_Corps",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 302.3,
+   "held": true,
+   "after_ratio": 1.36
+  },
+  {
+   "title": "Ella_Beatty",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 12.24,
+   "held": true,
+   "after_ratio": 2.04
+  },
+  {
+   "title": "Unabomber_(film)",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 44.36,
+   "held": true,
+   "after_ratio": 4.33
+  },
+  {
+   "title": "Sass_Jordan",
+   "date": "2026-10-04",
+   "flagged": false,
+   "velocity": 268.96,
+   "held": true,
+   "after_ratio": 3.87
+  },
+  {
+   "title": "James_Blunt",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 24.0,
+   "held": true,
+   "after_ratio": 13.98
+  },
+  {
+   "title": "Anthony_Head",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 6.86,
+   "held": false,
+   "after_ratio": 0.93
+  },
+  {
+   "title": "Asian_Games",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 28.17,
+   "held": false,
+   "after_ratio": 0.53
+  },
+  {
+   "title": "India_at_the_2022_Asian_Games",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 43.1,
+   "held": false,
+   "after_ratio": 0.11
+  },
+  {
+   "title": "2024_Cornell_University_rape_allegations",
+   "date": "2026-10-04",
+   "flagged": false,
+   "velocity": 32347.86,
+   "held": true,
+   "after_ratio": 6918.43
+  },
+  {
+   "title": "Pentobarbital",
+   "date": "2026-10-04",
+   "flagged": false,
+   "velocity": 55.7,
+   "held": true,
+   "after_ratio": 1.73
+  },
+  {
+   "title": "Tom_Bateman_(actor)",
+   "date": "2026-10-04",
+   "flagged": true,
+   "velocity": 16.22,
+   "held": true,
+   "after_ratio": 2.54
+  },
+  {
+   "title": "Jack_Smith_(lawyer)",
+   "date": "2026-10-04",
+   "flagged": false,
+   "velocity": 93.65,
+   "held": true,
+   "after_ratio": 2.62
+  },
+  {
+   "title": "Lizzie_Borden",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 210.94,
+   "held": true,
+   "after_ratio": 16.19
+  },
+  {
+   "title": "India_at_the_2026_Asian_Games",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 63.55,
+   "held": false,
+   "after_ratio": 0.43
+  },
+  {
+   "title": "2026_Asian_Games_medal_table",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 44892.9,
+   "held": true,
+   "after_ratio": 327.09
+  },
+  {
+   "title": "Aileen_Wuornos",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 30.08,
+   "held": true,
+   "after_ratio": 3.86
+  },
+  {
+   "title": "Monster:_The_Lizzie_Borden_Story",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 144398.57,
+   "held": true,
+   "after_ratio": 13688.61
+  },
+  {
+   "title": "The_Paradise_(2026_Indian_film)",
+   "date": "2026-09-27",
+   "flagged": false,
+   "velocity": 134947.14,
+   "held": true,
+   "after_ratio": 920.46
+  },
+  {
+   "title": "2026_Asian_Games",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 40.19,
+   "held": false,
+   "after_ratio": 0.52
+  },
+  {
+   "title": "Elizabeth_Holmes",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 30.5,
+   "held": true,
+   "after_ratio": 41.03
+  },
+  {
+   "title": "Ella_Beatty",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 28.76,
+   "held": true,
+   "after_ratio": 2.85
+  },
+  {
+   "title": "Justin_Verlander",
+   "date": "2026-09-27",
+   "flagged": false,
+   "velocity": 42.34,
+   "held": false,
+   "after_ratio": 0.84
+  },
+  {
+   "title": "Cindy_Crawford",
+   "date": "2026-09-27",
+   "flagged": false,
+   "velocity": 30.43,
+   "held": true,
+   "after_ratio": 1.44
+  },
+  {
+   "title": "Rande_Gerber",
+   "date": "2026-09-27",
+   "flagged": false,
+   "velocity": 47.56,
+   "held": true,
+   "after_ratio": 1.78
+  },
+  {
+   "title": "Presley_Gerber",
+   "date": "2026-09-27",
+   "flagged": false,
+   "velocity": 59519.71,
+   "held": true,
+   "after_ratio": 10267.82
+  },
+  {
+   "title": "Chad_Gilbert",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 64.48,
+   "held": true,
+   "after_ratio": 1.75
+  },
+  {
+   "title": "Modha_Rathri",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 53908.14,
+   "held": true,
+   "after_ratio": 4793.21
+  },
+  {
+   "title": "Kate_Upton",
+   "date": "2026-09-27",
+   "flagged": false,
+   "velocity": 28.7,
+   "held": false,
+   "after_ratio": 1.15
+  },
+  {
+   "title": "You_Can_See_Everything",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 51858.71,
+   "held": true,
+   "after_ratio": 117685.71
+  },
+  {
+   "title": "Tom_Bateman_(actor)",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 29.03,
+   "held": true,
+   "after_ratio": 3.12
+  },
+  {
+   "title": "Forgotten_Island",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 14.75,
+   "held": true,
+   "after_ratio": 4.1
+  },
+  {
+   "title": "Heart_of_the_Beast",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 21.06,
+   "held": true,
+   "after_ratio": 6.01
+  },
+  {
+   "title": "American_Horror_Story:_13",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 45069.14,
+   "held": true,
+   "after_ratio": 17062.86
+  },
+  {
+   "title": "Dorothy_(film)",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 43831.29,
+   "held": true,
+   "after_ratio": 27298.96
+  },
+  {
+   "title": "The_Love_Hypothesis_(film)",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 61.42,
+   "held": true,
+   "after_ratio": 6.4
+  },
+  {
+   "title": "XXXXX_(album)",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 793.11,
+   "held": true,
+   "after_ratio": 378.41
+  },
+  {
+   "title": "Nigella_Lawson",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 30.81,
+   "held": true,
+   "after_ratio": 9.66
+  },
+  {
+   "title": "Vicky_Krieps",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 62.88,
+   "held": true,
+   "after_ratio": 5.86
+  },
+  {
+   "title": "Warren_Beatty",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 6.36,
+   "held": false,
+   "after_ratio": 0.93
+  },
+  {
+   "title": "Neagley",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 24.74,
+   "held": true,
+   "after_ratio": 3.63
+  },
+  {
+   "title": "Primetime_(film)",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 87896.14,
+   "held": true,
+   "after_ratio": 26878.29
+  },
+  {
+   "title": "Charlie_Hunnam",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 8.32,
+   "held": true,
+   "after_ratio": 1.55
+  },
+  {
+   "title": "Mushtaq_Khan",
+   "date": "2026-09-27",
+   "flagged": false,
+   "velocity": 123.74,
+   "held": true,
+   "after_ratio": 1.72
+  },
+  {
+   "title": "Lance_Oppenheim",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 65.47,
+   "held": true,
+   "after_ratio": 33.23
+  },
+  {
+   "title": "UEFA_Nations_League",
+   "date": "2026-09-27",
+   "flagged": false,
+   "velocity": 5.43,
+   "held": false,
+   "after_ratio": 0.25
+  },
+  {
+   "title": "Resident_Evil_(2026_film)",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 25.4,
+   "held": true,
+   "after_ratio": 5.74
+  },
+  {
+   "title": "Lili_Reinhart",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 17.03,
+   "held": true,
+   "after_ratio": 2.77
+  },
+  {
+   "title": "Elizabeth_B\u00e1thory",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 19.93,
+   "held": true,
+   "after_ratio": 2.6
+  },
+  {
+   "title": "Nance_O'Neil",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 403.35,
+   "held": true,
+   "after_ratio": 31.12
+  },
+  {
+   "title": "Riley_Green",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 15.39,
+   "held": true,
+   "after_ratio": 2.46
+  },
+  {
+   "title": "Austin_Abrams",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 17.2,
+   "held": true,
+   "after_ratio": 6.69
+  },
+  {
+   "title": "Tilcayo",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 33648.43,
+   "held": true,
+   "after_ratio": 1674.79
+  },
+  {
+   "title": "Sarah_Paulson",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 7.92,
+   "held": true,
+   "after_ratio": 2.48
+  },
+  {
+   "title": "Digger_(2026_film)",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 7.75,
+   "held": true,
+   "after_ratio": 4.78
+  },
+  {
+   "title": "Jev_(AI_model)",
+   "date": "2026-09-27",
+   "flagged": false,
+   "velocity": 32491.29,
+   "held": true,
+   "after_ratio": 3137.71
+  },
+  {
+   "title": "Daisy_Ridley",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 10.7,
+   "held": true,
+   "after_ratio": 1.73
+  },
+  {
+   "title": "The_Love_Hypothesis",
+   "date": "2026-09-27",
+   "flagged": true,
+   "velocity": 62.82,
+   "held": true,
+   "after_ratio": 4.6
+  },
+  {
+   "title": "Lizzie_Borden",
+   "date": "2026-09-20",
+   "flagged": true,
+   "velocity": 203.57,
+   "held": true,
+   "after_ratio": 24.23
+  },
+  {
+   "title": "Monster:_The_Lizzie_Borden_Story",
+   "date": "2026-09-20",
+   "flagged": true,
+   "velocity": 134499.0,
+   "held": true,
+   "after_ratio": 19500.96
+  },
+  {
+   "title": "Macklemore",
+   "date": "2026-09-20",
+   "flagged": true,
+   "velocity": 108.92,
+   "held": true,
+   "after_ratio": 2.35
+  },
+  {
+   "title": "John_Tuggle",
+   "date": "2026-09-20",
+   "flagged": true,
+   "velocity": 495.53,
+   "held": true,
+   "after_ratio": 19.27
+  },
+  {
+   "title": "Robert_Kraft",
+   "date": "2026-09-20",
+   "flagged": true,
+   "velocity": 130.92,
+   "held": true,
+   "after_ratio": 2.39
+  },
+  {
+   "title": "Resident_Evil_(2026_film)",
+   "date": "2026-09-20",
+   "flagged": true,
+   "velocity": 37.44,
+   "held": true,
+   "after_ratio": 6.42
+  },
+  {
+   "title": "Duncan_Sheik",
+   "date": "2026-09-20",
+   "flagged": false,
+   "velocity": 366.41,
+   "held": true,
+   "after_ratio": 4.79
+  },
+  {
+   "title": "Ed_Sheeran",
+   "date": "2026-09-20",
+   "flagged": false,
+   "velocity": 18.22,
+   "held": false,
+   "after_ratio": 0.89
+  },
+  {
+   "title": "2026_Swedish_general_election",
+   "date": "2026-09-20",
+   "flagged": true,
+   "velocity": 54.72,
+   "held": true,
+   "after_ratio": 2.14
+  },
+  {
+   "title": "JJ_Gabriel",
+   "date": "2026-09-20",
+   "flagged": true,
+   "velocity": 34.36,
+   "held": true,
+   "after_ratio": 2.15
+  },
+  {
+   "title": "Ella_Beatty",
+   "date": "2026-09-20",
+   "flagged": false,
+   "velocity": 24.38,
+   "held": true,
+   "after_ratio": 3.96
+  },
+  {
+   "title": "Tom_Pelphrey",
+   "date": "2026-09-20",
+   "flagged": false,
+   "velocity": 21.35,
+   "held": true,
+   "after_ratio": 1.3
+  },
+  {
+   "title": "Alexander_Zverev",
+   "date": "2026-09-20",
+   "flagged": false,
+   "velocity": 22.01,
+   "held": false,
+   "after_ratio": 1.24
+  },
+  {
+   "title": "2026_Asian_Games",
+   "date": "2026-09-20",
+   "flagged": true,
+   "velocity": 15.61,
+   "held": true,
+   "after_ratio": 1.33
+  },
+  {
+   "title": "78th_Primetime_Emmy_Awards",
+   "date": "2026-09-20",
+   "flagged": false,
+   "velocity": 22.65,
+   "held": false,
+   "after_ratio": 0.5
+  },
+  {
+   "title": "Marvel's_Wolverine",
+   "date": "2026-09-20",
+   "flagged": true,
+   "velocity": 27.05,
+   "held": true,
+   "after_ratio": 1.32
+  },
+  {
+   "title": "Neagley",
+   "date": "2026-09-20",
+   "flagged": true,
+   "velocity": 38.82,
+   "held": true,
+   "after_ratio": 4.94
+  },
+  {
+   "title": "Lane_Kiffin",
+   "date": "2026-09-20",
+   "flagged": false,
+   "velocity": 63.08,
+   "held": true,
+   "after_ratio": 4.25
+  },
+  {
+   "title": "Elizabeth_Holmes",
+   "date": "2026-09-20",
+   "flagged": true,
+   "velocity": 14.26,
+   "held": true,
+   "after_ratio": 36.95
+  },
+  {
+   "title": "Bob_Mackie",
+   "date": "2026-09-20",
+   "flagged": false,
+   "velocity": 131.85,
+   "held": true,
+   "after_ratio": 2.3
+  },
+  {
+   "title": "Aileen_Wuornos",
+   "date": "2026-09-20",
+   "flagged": false,
+   "velocity": 13.9,
+   "held": true,
+   "after_ratio": 5.76
+  },
+  {
+   "title": "Carrot_Top",
+   "date": "2026-09-20",
+   "flagged": false,
+   "velocity": 66.31,
+   "held": true,
+   "after_ratio": 4.57
+  },
+  {
+   "title": "Mirzapur_(film)",
+   "date": "2026-09-20",
+   "flagged": true,
+   "velocity": 29.0,
+   "held": true,
+   "after_ratio": 5.57
+  },
+  {
+   "title": "UFC_331",
+   "date": "2026-09-20",
+   "flagged": false,
+   "velocity": 12.64,
+   "held": false,
+   "after_ratio": 0.27
+  },
+  {
+   "title": "Kaley_Cuoco",
+   "date": "2026-09-20",
+   "flagged": false,
+   "velocity": 9.05,
+   "held": false,
+   "after_ratio": 1.14
+  },
+  {
+   "title": "Jyothika",
+   "date": "2026-09-20",
+   "flagged": false,
+   "velocity": 21.68,
+   "held": false,
+   "after_ratio": 1.22
+  },
+  {
+   "title": "Vicky_Krieps",
+   "date": "2026-09-20",
+   "flagged": true,
+   "velocity": 68.54,
+   "held": true,
+   "after_ratio": 8.7
+  },
+  {
+   "title": "XXXXX_(album)",
+   "date": "2026-09-20",
+   "flagged": true,
+   "velocity": 6867.69,
+   "held": true,
+   "after_ratio": 3409.37
+  },
+  {
+   "title": "Joe_O'Cearuill",
+   "date": "2026-09-20",
+   "flagged": true,
+   "velocity": 113.77,
+   "held": true,
+   "after_ratio": 3.86
+  },
+  {
+   "title": "Kenneth_Walker_III",
+   "date": "2026-09-20",
+   "flagged": false,
+   "velocity": 66.18,
+   "held": true,
+   "after_ratio": 10.61
+  },
+  {
+   "title": "Charles_Spencer,_9th_Earl_Spencer",
+   "date": "2026-09-20",
+   "flagged": true,
+   "velocity": 31.44,
+   "held": false,
+   "after_ratio": 1.16
+  },
+  {
+   "title": "Mariska_Hargitay",
+   "date": "2026-09-20",
+   "flagged": false,
+   "velocity": 7.68,
+   "held": false,
+   "after_ratio": 1.08
+  },
+  {
+   "title": "Tilcayo_tiger_cat",
+   "date": "2026-09-20",
+   "flagged": false,
+   "velocity": 37295.71,
+   "held": true,
+   "after_ratio": 26.18
+  },
+  {
+   "title": "Modha_Rathri",
+   "date": "2026-09-20",
+   "flagged": true,
+   "velocity": 38440.71,
+   "held": true,
+   "after_ratio": 6341.57
+  },
+  {
+   "title": "Mandaadi",
+   "date": "2026-09-20",
+   "flagged": true,
+   "velocity": 71.58,
+   "held": true,
+   "after_ratio": 23.36
+  },
+  {
+   "title": "Maria_Sten",
+   "date": "2026-09-20",
+   "flagged": true,
+   "velocity": 35.71,
+   "held": true,
+   "after_ratio": 5.18
+  },
+  {
+   "title": "Michael_J._Fox",
+   "date": "2026-09-20",
+   "flagged": false,
+   "velocity": 5.62,
+   "held": false,
+   "after_ratio": 1.11
+  },
+  {
+   "title": "Houthis",
+   "date": "2026-09-20",
+   "flagged": true,
+   "velocity": 15.7,
+   "held": true,
+   "after_ratio": 6.47
+  },
+  {
+   "title": "Gable_Steveson",
+   "date": "2026-09-20",
+   "flagged": false,
+   "velocity": 25.54,
+   "held": false,
+   "after_ratio": 0.51
+  },
+  {
+   "title": "Chad_Gilbert",
+   "date": "2026-09-20",
+   "flagged": false,
+   "velocity": 33.52,
+   "held": true,
+   "after_ratio": 2.29
+  },
+  {
+   "title": "G._D._Naidu",
+   "date": "2026-09-20",
+   "flagged": true,
+   "velocity": 788.77,
+   "held": true,
+   "after_ratio": 107.91
+  },
+  {
+   "title": "Resident_Evil_(film_series)",
+   "date": "2026-09-20",
+   "flagged": true,
+   "velocity": 9.56,
+   "held": true,
+   "after_ratio": 2.47
+  },
+  {
+   "title": "Julia_Stiles",
+   "date": "2026-09-20",
+   "flagged": true,
+   "velocity": 15.21,
+   "held": true,
+   "after_ratio": 7.81
+  },
+  {
+   "title": "Michael_Polansky",
+   "date": "2026-09-20",
+   "flagged": true,
+   "velocity": 18.39,
+   "held": true,
+   "after_ratio": 1.57
+  },
+  {
+   "title": "Sydney_Sweeney",
+   "date": "2026-09-20",
+   "flagged": true,
+   "velocity": 7.77,
+   "held": true,
+   "after_ratio": 1.88
+  },
+  {
+   "title": "Elizabeth_Holmes",
+   "date": "2026-09-13",
+   "flagged": false,
+   "velocity": 77.17,
+   "held": true,
+   "after_ratio": 30.1
+  },
+  {
+   "title": "Elena_Rybakina",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 115.24,
+   "held": true,
+   "after_ratio": 1.39
+  },
+  {
+   "title": "Ben_Shelton",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 93.57,
+   "held": false,
+   "after_ratio": 0.6
+  },
+  {
+   "title": "Hanuman_Ansh",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 133643.29,
+   "held": true,
+   "after_ratio": 26022.18
+  },
+  {
+   "title": "Alexander_Zverev",
+   "date": "2026-09-13",
+   "flagged": false,
+   "velocity": 26.13,
+   "held": false,
+   "after_ratio": 0.91
+  },
+  {
+   "title": "Aryna_Sabalenka",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 26.42,
+   "held": false,
+   "after_ratio": 0.42
+  },
+  {
+   "title": "United_Airlines_Flight_93",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 43.05,
+   "held": false,
+   "after_ratio": 0.99
+  },
+  {
+   "title": "You_Can_See_Everything",
+   "date": "2026-09-13",
+   "flagged": false,
+   "velocity": 90076.43,
+   "held": true,
+   "after_ratio": 84651.71
+  },
+  {
+   "title": "The_Falling_Man",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 63.77,
+   "held": false,
+   "after_ratio": 1.23
+  },
+  {
+   "title": "September_11_attacks",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 23.26,
+   "held": false,
+   "after_ratio": 1.22
+  },
+  {
+   "title": "G._D._Naidu",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 2078.45,
+   "held": true,
+   "after_ratio": 171.6
+  },
+  {
+   "title": "Mirzapur_(film)",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 80.66,
+   "held": true,
+   "after_ratio": 6.2
+  },
+  {
+   "title": "Nathan_Fielder",
+   "date": "2026-09-13",
+   "flagged": false,
+   "velocity": 67.16,
+   "held": true,
+   "after_ratio": 35.87
+  },
+  {
+   "title": "Killing_of_the_Clancy_children",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 226249.0,
+   "held": true,
+   "after_ratio": 26474.21
+  },
+  {
+   "title": "Bryan_Shelton",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 245.08,
+   "held": false,
+   "after_ratio": 0.65
+  },
+  {
+   "title": "Trinity_Rodman",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 30.47,
+   "held": false,
+   "after_ratio": 0.8
+  },
+  {
+   "title": "Hijackers_in_the_September_11_attacks",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 40.14,
+   "held": false,
+   "after_ratio": 1.29
+  },
+  {
+   "title": "Shailene_Woodley",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 14.4,
+   "held": true,
+   "after_ratio": 2.89
+  },
+  {
+   "title": "Casualties_of_the_September_11_attacks",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 45.44,
+   "held": false,
+   "after_ratio": 0.98
+  },
+  {
+   "title": "Michael_Polansky",
+   "date": "2026-09-13",
+   "flagged": false,
+   "velocity": 38.6,
+   "held": true,
+   "after_ratio": 1.98
+  },
+  {
+   "title": "Mohamed_Atta",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 34.7,
+   "held": false,
+   "after_ratio": 1.25
+  },
+  {
+   "title": "Navier\u2013Stokes_equations",
+   "date": "2026-09-13",
+   "flagged": false,
+   "velocity": 72.43,
+   "held": true,
+   "after_ratio": 4.06
+  },
+  {
+   "title": "American_Airlines_Flight_11",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 34.83,
+   "held": false,
+   "after_ratio": 1.18
+  },
+  {
+   "title": "Alternative_for_Germany",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 22.61,
+   "held": true,
+   "after_ratio": 1.52
+  },
+  {
+   "title": "World_Trade_Center_(1973\u20132001)",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 19.94,
+   "held": false,
+   "after_ratio": 1.29
+  },
+  {
+   "title": "Alice_Weidel",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 45.0,
+   "held": true,
+   "after_ratio": 3.4
+  },
+  {
+   "title": "Frances_Tiafoe",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 92.85,
+   "held": false,
+   "after_ratio": 0.65
+  },
+  {
+   "title": "The_Gentlemen_(2024_TV_series)",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 37.45,
+   "held": true,
+   "after_ratio": 9.17
+  },
+  {
+   "title": "Kaya_Scodelario",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 17.23,
+   "held": true,
+   "after_ratio": 4.31
+  },
+  {
+   "title": "Emma_Navarro",
+   "date": "2026-09-13",
+   "flagged": false,
+   "velocity": 58.45,
+   "held": false,
+   "after_ratio": 0.49
+  },
+  {
+   "title": "Ryan_Garcia",
+   "date": "2026-09-13",
+   "flagged": false,
+   "velocity": 15.36,
+   "held": false,
+   "after_ratio": 0.75
+  },
+  {
+   "title": "Neem_Karoli_Baba",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 49.66,
+   "held": true,
+   "after_ratio": 6.18
+  },
+  {
+   "title": "Theo_James",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 16.39,
+   "held": true,
+   "after_ratio": 3.51
+  },
+  {
+   "title": "Labor_Day",
+   "date": "2026-09-13",
+   "flagged": false,
+   "velocity": 39.36,
+   "held": false,
+   "after_ratio": 0.45
+  },
+  {
+   "title": "Lady_Gaga",
+   "date": "2026-09-13",
+   "flagged": false,
+   "velocity": 7.71,
+   "held": false,
+   "after_ratio": 1.21
+  },
+  {
+   "title": "Barry_Melrose",
+   "date": "2026-09-13",
+   "flagged": false,
+   "velocity": 777.03,
+   "held": true,
+   "after_ratio": 18.53
+  },
+  {
+   "title": "Arch_Manning",
+   "date": "2026-09-13",
+   "flagged": false,
+   "velocity": 47.18,
+   "held": true,
+   "after_ratio": 13.14
+  },
+  {
+   "title": "Alex_Michelsen",
+   "date": "2026-09-13",
+   "flagged": false,
+   "velocity": 248.17,
+   "held": true,
+   "after_ratio": 1.68
+  },
+  {
+   "title": "Todd_Beamer",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 84.33,
+   "held": true,
+   "after_ratio": 1.58
+  },
+  {
+   "title": "Coco_Gauff",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 26.25,
+   "held": false,
+   "after_ratio": 0.63
+  },
+  {
+   "title": "Welles_Crowther",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 114.87,
+   "held": true,
+   "after_ratio": 1.72
+  },
+  {
+   "title": "Conor_Benn",
+   "date": "2026-09-13",
+   "flagged": false,
+   "velocity": 49.33,
+   "held": false,
+   "after_ratio": 0.89
+  },
+  {
+   "title": "Mandaadi",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 91.54,
+   "held": true,
+   "after_ratio": 37.99
+  },
+  {
+   "title": "Khalid_Sheikh_Mohammed",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 22.4,
+   "held": true,
+   "after_ratio": 1.6
+  },
+  {
+   "title": "Navier\u2013Stokes_existence_and_smoothness",
+   "date": "2026-09-13",
+   "flagged": true,
+   "velocity": 142.07,
+   "held": true,
+   "after_ratio": 5.34
+  },
+  {
+   "title": "Killing_of_the_Clancy_children",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 676244.86,
+   "held": true,
+   "after_ratio": 39725.61
+  },
+  {
+   "title": "Gloria_Steinem",
+   "date": "2026-09-06",
+   "flagged": false,
+   "velocity": 152.13,
+   "held": true,
+   "after_ratio": 2.17
+  },
+  {
+   "title": "Hanuman_Ansh",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 130043.43,
+   "held": true,
+   "after_ratio": 38636.57
+  },
+  {
+   "title": "Dolly_Parton",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 22.23,
+   "held": true,
+   "after_ratio": 2.94
+  },
+  {
+   "title": "The_Whisper_Man",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 97.19,
+   "held": true,
+   "after_ratio": 8.96
+  },
+  {
+   "title": "Neem_Karoli_Baba",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 58.12,
+   "held": true,
+   "after_ratio": 9.76
+  },
+  {
+   "title": "Buddy_(2026_film)",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 117.29,
+   "held": true,
+   "after_ratio": 21.98
+  },
+  {
+   "title": "The_Gentlemen_(2024_TV_series)",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 28.23,
+   "held": true,
+   "after_ratio": 12.15
+  },
+  {
+   "title": "Mirzapur_(film)",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 73.76,
+   "held": true,
+   "after_ratio": 10.75
+  },
+  {
+   "title": "Constance_Fisher",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 1861.05,
+   "held": true,
+   "after_ratio": 56.05
+  },
+  {
+   "title": "Richard_O'Sullivan",
+   "date": "2026-09-06",
+   "flagged": false,
+   "velocity": 74.24,
+   "held": true,
+   "after_ratio": 1.36
+  },
+  {
+   "title": "John_Ternus",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 50.22,
+   "held": true,
+   "after_ratio": 2.68
+  },
+  {
+   "title": "Bethlehem_Kudumba_Unit",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 84.02,
+   "held": true,
+   "after_ratio": 49.1
+  },
+  {
+   "title": "Miss_World_2026",
+   "date": "2026-09-06",
+   "flagged": false,
+   "velocity": 49.44,
+   "held": false,
+   "after_ratio": 0.88
+  },
+  {
+   "title": "David_Bale",
+   "date": "2026-09-06",
+   "flagged": false,
+   "velocity": 82.9,
+   "held": true,
+   "after_ratio": 1.42
+  },
+  {
+   "title": "Katie_Taylor",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 107.3,
+   "held": true,
+   "after_ratio": 1.41
+  },
+  {
+   "title": "2026_Nepal_floods",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 47902.57,
+   "held": true,
+   "after_ratio": 265.21
+  },
+  {
+   "title": "Murder_of_Tupac_Shakur",
+   "date": "2026-09-06",
+   "flagged": false,
+   "velocity": 46.53,
+   "held": true,
+   "after_ratio": 2.91
+  },
+  {
+   "title": "2026_Saxony-Anhalt_state_election",
+   "date": "2026-09-06",
+   "flagged": false,
+   "velocity": 65.21,
+   "held": true,
+   "after_ratio": 4.22
+  },
+  {
+   "title": "G._D._Naidu",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 4113.82,
+   "held": true,
+   "after_ratio": 813.06
+  },
+  {
+   "title": "Lake_Ontario",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 87.79,
+   "held": true,
+   "after_ratio": 4.95
+  },
+  {
+   "title": "Equal_Earth_projection",
+   "date": "2026-09-06",
+   "flagged": false,
+   "velocity": 231.25,
+   "held": true,
+   "after_ratio": 9.02
+  },
+  {
+   "title": "Hayden_Panettiere",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 5.55,
+   "held": true,
+   "after_ratio": 3.37
+  },
+  {
+   "title": "Iva_Jovic",
+   "date": "2026-09-06",
+   "flagged": false,
+   "velocity": 47.53,
+   "held": false,
+   "after_ratio": 1.12
+  },
+  {
+   "title": "2026_US_Open_\u2013_Men's_singles",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 37761.71,
+   "held": true,
+   "after_ratio": 605.0
+  },
+  {
+   "title": "Theo_James",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 8.88,
+   "held": true,
+   "after_ratio": 4.49
+  },
+  {
+   "title": "Andy_Williams_(guitarist)",
+   "date": "2026-09-06",
+   "flagged": false,
+   "velocity": 397.01,
+   "held": true,
+   "after_ratio": 23.65
+  },
+  {
+   "title": "The_Runner_(2026_film)",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 35055.14,
+   "held": true,
+   "after_ratio": 2900.82
+  },
+  {
+   "title": "Tim_Curry",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 12.07,
+   "held": true,
+   "after_ratio": 1.51
+  },
+  {
+   "title": "Maria_Bartiromo",
+   "date": "2026-09-06",
+   "flagged": false,
+   "velocity": 56.31,
+   "held": true,
+   "after_ratio": 2.31
+  },
+  {
+   "title": "Miley_Cyrus",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 6.19,
+   "held": true,
+   "after_ratio": 1.87
+  },
+  {
+   "title": "Jai_Arrow",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 37.94,
+   "held": true,
+   "after_ratio": 2.42
+  },
+  {
+   "title": "Kaya_Scodelario",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 10.89,
+   "held": true,
+   "after_ratio": 5.85
+  },
+  {
+   "title": "2026_US_Open_\u2013_Women's_singles",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 31614.14,
+   "held": true,
+   "after_ratio": 399.57
+  },
+  {
+   "title": "Mayday_(2026_film)",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 43.4,
+   "held": true,
+   "after_ratio": 8.3
+  },
+  {
+   "title": "I'm_Game_(film)",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 31476.57,
+   "held": true,
+   "after_ratio": 3682.32
+  },
+  {
+   "title": "Wendell_Berry",
+   "date": "2026-09-06",
+   "flagged": false,
+   "velocity": 61.46,
+   "held": true,
+   "after_ratio": 2.55
+  },
+  {
+   "title": "Haakon_VIII",
+   "date": "2026-09-06",
+   "flagged": false,
+   "velocity": 30560.86,
+   "held": true,
+   "after_ratio": 2168.96
+  },
+  {
+   "title": "Labor_Day",
+   "date": "2026-09-06",
+   "flagged": false,
+   "velocity": 30.48,
+   "held": false,
+   "after_ratio": 0.73
+  },
+  {
+   "title": "Carla_Jeffery",
+   "date": "2026-09-06",
+   "flagged": false,
+   "velocity": 27856.71,
+   "held": true,
+   "after_ratio": 1231.57
+  },
+  {
+   "title": "Alphonso_Smith",
+   "date": "2026-09-06",
+   "flagged": false,
+   "velocity": 3179.25,
+   "held": true,
+   "after_ratio": 25.72
+  },
+  {
+   "title": "9_to_5_(film)",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 54.71,
+   "held": true,
+   "after_ratio": 5.24
+  },
+  {
+   "title": "The_Blood_of_Dawnwalker",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 28.22,
+   "held": true,
+   "after_ratio": 3.22
+  },
+  {
+   "title": "Harald_V",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 15.39,
+   "held": false,
+   "after_ratio": 1.05
+  },
+  {
+   "title": "Iliman_Ndiaye",
+   "date": "2026-09-06",
+   "flagged": true,
+   "velocity": 33.77,
+   "held": true,
+   "after_ratio": 2.12
+  }
+ ]
+}
