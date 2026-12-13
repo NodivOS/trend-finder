@@ -74,6 +74,9 @@ def run(out_dir):
                                 "url": "https://en.wikipedia.org/wiki/" + t}
     T.google_trending = lambda geo="US": [{"term": "fresh riser", "traffic": "5000+", "news": []}]
     T.hn_count = lambda term, a, b: 1
+    T.google_news_counts = lambda term, as_of: {"source": "google news", "recent_count": 3, "prior_28d_count": 12, "saturated": False,
+        "recent": 3, "baseline": 3, "velocity": 1.0, "persistence_weeks": None, "peak_share": 0.0, "seasonal": False,
+        "last_year_velocity": None, "onset_days_ago": None}
     collect.time.sleep = lambda s: None
     collect.DATA = backtest.DATA = out_dir
 

@@ -117,7 +117,9 @@ function card(it, live) {
   row(t, "Weeks above baseline", String(it.persistence_weeks));
   if (it.wikipedia) { row(t, "Wikipedia views per day", fmt(it.wikipedia.recent) + " now, " + fmt(it.wikipedia.baseline) + " before");
     if (it.wikipedia.last_year_velocity != null) row(t, "Same week last year", it.wikipedia.last_year_velocity + "x its baseline then"); }
-  if (it.news) row(t, "News articles, last 7 days", fmt(it.news.recent_count) + " (" + it.news.velocity + "x share of coverage)");
+  if (it.news) row(t, "News articles, last 7 days", it.news.source === "google news"
+      ? (it.news.saturated ? "100+ (too common to measure a rise)" : fmt(it.news.recent_count) + " vs " + fmt(it.news.baseline) + " per week before (" + it.news.velocity + "x)")
+      : fmt(it.news.recent_count) + " (" + it.news.velocity + "x share of coverage)");
   if (it.hackernews) row(t, "Hacker News stories, 7 days", it.hackernews.recent + " (" + it.hackernews.velocity + "x)");
   if (it.google) row(t, "Google trending searches", it.google.traffic || "listed");
   if (it.lead) row(t, "Sequence", it.lead);

@@ -90,11 +90,38 @@ def google_trending(geo="US"):
     return out
 
 
+GDELT_OFF = {"off": False}
+
+
+def google_news_counts(term, as_of):
+    """News article counts from Google News search: last 7 days, and days 8 to 35.
+    Google returns at most 100 items per query, so a count of 100 means 'at least 100'."""
+    def count(after, before):
+        q = urllib.parse.quote(f'"{term}" after:{after:%Y-%m-%d} before:{before:%Y-%m-%d}')
+        root = ET.fromstring(http_text(f"https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en"))
+        return sum(1 for _ in root.iter("item"))
+    end = as_of + timedelta(days=1)
+    recent = count(end - timedelta(days=7), end)
+    prior = count(end - timedelta(days=35), end - timedelta(days=7))
+    saturated = prior >= 100
+    velocity = recent / max(prior / 4, 1.0)
+    return {"source": "google news", "recent_count": recent, "prior_28d_count": prior, "saturated": saturated,
+            "recent": recent, "baseline": round(prior / 4, 1), "velocity": round(velocity, 2),
+            "persistence_weeks": None, "peak_share": 0.0, "seasonal": False,
+            "last_year_velocity": None, "onset_days_ago": None}
+
+
 def gdelt_series(term):
     """Daily worldwide news article counts for a phrase over 3 months -> list of (date, share)."""
     q = urllib.parse.quote(f'"{term}"')
+    if GDELT_OFF["off"]:
+        raise RuntimeError("gdelt unavailable this run")
     url = f"https://api.gdeltproject.org/api/v2/doc/doc?query={q}&mode=timelinevolraw&format=json&timespan=3m"
-    tl = http_json(url, retries=2, pause=6).get("timeline", [])
+    try:
+        tl = http_json(url, retries=1).get("timeline", [])
+    except Exception:
+        GDELT_OFF["off"] = True  # refused once (usually rate limited): stop asking for the rest of the run
+        raise
     out = []
     for p in (tl[0]["data"] if tl else []):
         d = datetime.strptime(p["date"][:8], "%Y%m%d").date()
@@ -174,18 +201,20 @@ def score_trend(wiki, news, hn, in_google, cfg):
     confirmed_by = []
     if wiki and wiki["velocity"] >= t["min_velocity"] and wiki["recent"] >= t["min_daily_views"]:
         confirmed_by.append("wikipedia")
-    if news and news["velocity"] >= t["min_velocity"] and news["recent_count"] >= t["min_news_articles"]:
+    if (news and not news.get("saturated") and news["velocity"] >= t["min_velocity"]
+            and news["recent_count"] >= t["min_news_articles"]):
         confirmed_by.append("news")
     if hn and hn["recent"] >= t["min_hn_stories"] and hn["velocity"] >= t["min_velocity"]:
         confirmed_by.append("hackernews")
     if in_google:
         confirmed_by.append("google")
-    lead = wiki or news
+    lead = wiki if wiki else (news if news and news["persistence_weeks"] is not None else None)
     if not lead or not confirmed_by:
         return None
-    velocity = max((m["velocity"] for m in (wiki, news) if m), default=1.0)
+    velocity = max((m["velocity"] for m in (wiki, news) if m and not m.get("saturated")), default=1.0)
     backing = [m for m, tag in ((wiki, "wikipedia"), (news, "news")) if m and tag in confirmed_by]
-    persistence = min((m["persistence_weeks"] for m in backing), default=0)  # strictest confirming source
+    measured = [m["persistence_weeks"] for m in backing if m["persistence_weeks"] is not None]
+    persistence = min(measured, default=0)  # strictest confirming source that measures it
     seasonal = bool(wiki and wiki["seasonal"])
     spike = lead["peak_share"] > t["spike_peak_share"]
     vel_pts = 0 if velocity <= 1 else min(40.0, 40 * math.log2(velocity) / 3)

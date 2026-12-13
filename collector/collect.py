@@ -65,15 +65,23 @@ def build_dossier(title, as_of, cfg, google=None):
         spark = vals[-90:]
     except Exception as e:
         errors.append(f"wikipedia: {e}")
-    try:
-        g = T.gdelt_series(name)
-        time.sleep(5.5)  # GDELT asks for one request every 5 seconds
-        if len(g) >= 56:
-            news = T.analyze_series([s for _, _, s in g], floor=1e-7)
-            news["recent_count"] = sum(c for _, c, _ in g[-7:])
-            news_spark = [c for _, c, _ in g]
-    except Exception as e:
-        errors.append(f"news: {e}")
+    if not T.GDELT_OFF["off"]:
+        try:
+            g = T.gdelt_series(name)
+            time.sleep(5.5)  # GDELT asks for one request every 5 seconds
+            if len(g) >= 56:
+                news = T.analyze_series([s for _, _, s in g], floor=1e-7)
+                news["recent_count"] = sum(c for _, c, _ in g[-7:])
+                news["source"] = "gdelt"
+                news_spark = [c for _, c, _ in g]
+        except Exception:
+            pass
+    if news is None:
+        try:
+            news = T.google_news_counts(name, as_of)
+            time.sleep(1.0)
+        except Exception as e:
+            errors.append(f"news: {e}")
     try:
         end = as_of + timedelta(days=1)
         r = T.hn_count(name, end - timedelta(days=7), end)
@@ -145,6 +153,7 @@ def main():
         print(f"[{i}/{len(ordered)}] {title}", flush=True)
     order = {"confirmed": 0, "emerging": 1, "watch": 2}
     items.sort(key=lambda x: (order[x["level"]], -x["score"]))
+    status["news via"] = "gdelt" if not T.GDELT_OFF["off"] else "google news (gdelt refused)"
     for src in ("news", "hackernews"):
         failed = sum(1 for it in items if any(e.startswith(src) for e in it["source_errors"]))
         status[src] = "ok" if failed == 0 else f"{failed} of {len(items)} lookups failed"

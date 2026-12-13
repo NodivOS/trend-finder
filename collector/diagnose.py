@@ -11,6 +11,7 @@ tests = {
   "wiki_search": "https://en.wikipedia.org/w/api.php?action=opensearch&search=neurofeedback&limit=1&namespace=0&format=json",
   "google_rss": "https://trends.google.com/trending/rss?geo=US",
   "gdelt": 'https://api.gdeltproject.org/api/v2/doc/doc?query=%22neurofeedback%22&mode=timelinevolraw&format=json&timespan=3m',
+  "google_news": "https://news.google.com/rss/search?q=%22neurofeedback%22+after:2026-11-01&hl=en-US&gl=US&ceid=US:en",
   "hn": "https://hn.algolia.com/api/v1/search?query=%22neurofeedback%22&tags=story&hitsPerPage=0",
 }
 for name, url in tests.items():
