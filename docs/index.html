@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Trends">
+<meta name="theme-color" content="#10151c">
+<meta name="robots" content="noindex, nofollow">
+<title>Trend Finder</title>
+<style>
+:root{--bg:#f4f1ea;--card:#fffdf8;--ink:#1b2430;--mute:#66707d;--line:#e1dccf;--accent:#0f6b5c;--warn:#a65a12;--watch:#7a8494;--chip:#ece7da}
+@media (prefers-color-scheme:dark){:root{--bg:#10151c;--card:#182029;--ink:#e9edf2;--mute:#93a0b0;--line:#26313d;--accent:#4fc3ae;--warn:#e0a35c;--watch:#8693a5;--chip:#222d39}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding:env(safe-area-inset-top) 0 40px}
+.wrap{max-width:760px;margin:0 auto;padding:0 14px}
+header{padding:18px 0 6px}
+h1{font:700 26px/1.1 Georgia,"Times New Roman",serif;margin:0;letter-spacing:-.3px}
+.sub{color:var(--mute);font-size:13px;margin-top:4px}
+.status{display:flex;flex-wrap:wrap;gap:10px;font-size:12px;color:var(--mute);margin-top:8px}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-right:4px}
+.dot.bad{background:var(--warn)}
+.search{position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:5;display:flex;gap:8px}
+input[type=search]{flex:1;min-width:0;font-size:16px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+button{font:600 14px/1 inherit;border:0;border-radius:10px;padding:0 14px;background:var(--accent);color:var(--bg);min-height:44px}
+button:disabled{opacity:.5}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;font-size:13px;padding:7px 11px;border-radius:999px;background:var(--chip);color:var(--ink);border:1px solid transparent;min-height:0;font-weight:500}
+.chip.on{background:var(--ink);color:var(--bg)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px;margin:0 0 10px}
+.top{display:flex;gap:12px;align-items:flex-start;cursor:pointer}
+.score{flex:none;width:50px;text-align:center}
+.score b{display:block;font:700 22px/1 Georgia,serif}
+.score span{font-size:10px;text-transform:uppercase;letter-spacing:.6px;color:var(--mute)}
+.main{flex:1;min-width:0}
+.name{font-weight:650;font-size:16.5px}
+.desc{color:var(--mute);font-size:13px;margin-top:1px}
+.row{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px;align-items:center}
+.badge{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;padding:3px 7px;border-radius:5px;color:var(--bg)}
+.confirmed{background:var(--accent)}.emerging{background:var(--warn)}.watch{background:var(--watch)}.live{background:var(--ink)}
+.tag{font-size:11.5px;padding:3px 7px;border-radius:5px;background:var(--chip);color:var(--mute)}
+svg.spark{width:100%;height:40px;margin-top:8px;display:block}
+.detail{display:none;border-top:1px solid var(--line);margin-top:11px;padding-top:9px;font-size:14px}
+.card.open .detail{display:block}
+table{width:100%;border-collapse:collapse}
+td{padding:4px 0;vertical-align:top}
+td:first-child{color:var(--mute);width:46%}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:9px}
+.links a{color:var(--accent);font-weight:600;font-size:13.5px;text-decoration:none;padding:6px 0}
+.note{color:var(--mute);font-size:13px;margin:8px 0}
+.empty{text-align:center;color:var(--mute);padding:40px 10px}
+h2{font:700 15px/1.2 inherit;margin:20px 0 8px;text-transform:uppercase;letter-spacing:.7px;color:var(--mute)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Trend Finder</h1>
+    <div class="sub" id="asof">Loading</div>
+    <div class="status" id="status"></div>
+  </header>
+  <div class="search">
+    <input type="search" id="q" placeholder="Search any topic" autocomplete="off" enterkeyhint="search">
+    <button id="go">Look up</button>
+  </div>
+  <div class="chips" id="levels"></div>
+  <div class="chips" id="cats"></div>
+  <div id="live"></div>
+  <div id="list"></div>
+  <div id="backtest"></div>
+  <p class="note">The score measures how strong the evidence is that attention is rising and holding. It does not predict financial return or tell you what a trend means. Read the sources before acting.</p>
+</div>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const fmt = n => n == null ? "n/a" : n >= 1e6 ? (n/1e6).toFixed(1)+"M" : n >= 1e3 ? (n/1e3).toFixed(1)+"k" : String(Math.round(n));
+const mean = a => a.length ? a.reduce((x,y)=>x+y,0)/a.length : 0;
+let DATA = null, INDEX = {}, level = "all", cat = "all";
+const TH = {min_sources:2,min_weeks:2,min_velocity:1.5,min_daily_views:2000,min_news_articles:5,min_hn_stories:3,spike_peak_share:0.5};
+
+function spark(vals, color) {
+  const ns = "http://www.w3.org/2000/svg", s = document.createElementNS(ns, "svg");
+  s.setAttribute("class", "spark"); s.setAttribute("viewBox", "0 0 300 40"); s.setAttribute("preserveAspectRatio", "none");
+  if (!vals || vals.length < 2) return s;
+  const max = Math.max(...vals, 1), pts = vals.map((v,i)=>[(i/(vals.length-1))*300, 38-(v/max)*34]);
+  const p = document.createElementNS(ns, "path");
+  p.setAttribute("d", "M"+pts.map(a=>a[0].toFixed(1)+","+a[1].toFixed(1)).join("L"));
+  p.setAttribute("fill", "none"); p.setAttribute("stroke", color || "currentColor"); p.setAttribute("stroke-width", "1.8");
+  p.setAttribute("vector-effect", "non-scaling-stroke"); s.appendChild(p); return s;
+}
+
+function row(t, k, v) { const r = el("tr"); r.appendChild(el("td", null, k)); r.appendChild(el("td", null, v)); t.appendChild(r); }
+
+function card(it, live) {
+  const c = el("div", "card"), top = el("div", "top");
+  const sc = el("div", "score"); sc.appendChild(el("b", null, Math.round(it.score))); sc.appendChild(el("span", null, "score"));
+  const m = el("div", "main");
+  m.appendChild(el("div", "name", it.name));
+  if (it.description) m.appendChild(el("div", "desc", it.description));
+  const r = el("div", "row");
+  r.appendChild(el("span", "badge " + it.level, it.level));
+  if (live) r.appendChild(el("span", "badge live", "live lookup"));
+  (it.sources || []).forEach(s => r.appendChild(el("span", "tag", s)));
+  if (it.category && it.category !== "general") r.appendChild(el("span", "tag", it.category));
+  if (it.seasonal) r.appendChild(el("span", "tag", "seasonal"));
+  if (it.spike) r.appendChild(el("span", "tag", "one day spike"));
+  m.appendChild(r);
+  top.appendChild(sc); top.appendChild(m); c.appendChild(top);
+  c.appendChild(spark(it.spark, getComputedStyle(document.documentElement).getPropertyValue("--accent").trim()));
+  const d = el("div", "detail"), t = el("table");
+  row(t, "Rise vs own baseline", it.velocity + "x");
+  row(t, "Weeks above baseline", String(it.persistence_weeks));
+  if (it.wikipedia) { row(t, "Wikipedia views per day", fmt(it.wikipedia.recent) + " now, " + fmt(it.wikipedia.baseline) + " before");
+    if (it.wikipedia.last_year_velocity != null) row(t, "Same week last year", it.wikipedia.last_year_velocity + "x its baseline then"); }
+  if (it.news) row(t, "News articles, last 7 days", fmt(it.news.recent_count) + " (" + it.news.velocity + "x share of coverage)");
+  if (it.hackernews) row(t, "Hacker News stories, 7 days", it.hackernews.recent + " (" + it.hackernews.velocity + "x)");
+  if (it.google) row(t, "Google trending searches", it.google.traffic || "listed");
+  if (it.lead) row(t, "Sequence", it.lead);
+  const hist = INDEX[it.id];
+  if (hist && hist.points.length > 1) row(t, "Tracked since", hist.points[0][0] + " (" + hist.points.length + " days on the list)");
+  d.appendChild(t);
+  if (it.source_errors && it.source_errors.length) d.appendChild(el("div", "note", "Missing in this run: " + it.source_errors.map(e=>e.split(":")[0]).join(", ")));
+  const L = el("div", "links");
+  const add = (label, href) => { if (!href || !/^https:\/\//.test(href)) return; const a = el("a", null, label); a.href = href; a.target = "_blank"; a.rel = "noopener"; L.appendChild(a); };
+  const k = it.links || {};
+  add("Wikipedia", k.wikipedia); add("News", k.news); add("Google Trends", k.google_trends); add("Hacker News", k.hackernews);
+  if (it.google) it.google.news.forEach(n => add(n.source || "Article", n.url));
+  d.appendChild(L); c.appendChild(d);
+  top.addEventListener("click", () => c.classList.toggle("open"));
+  if (live) c.classList.add("open");
+  return c;
+}
+
+function chips(host, values, current, set) {
+  host.replaceChildren();
+  values.forEach(v => { const b = el("button", "chip" + (v === current ? " on" : ""), v); b.addEventListener("click", () => { set(v); render(); }); host.appendChild(b); });
+}
+
+function render() {
+  const list = $("list"); list.replaceChildren();
+  if (!DATA) { list.appendChild(el("div", "empty", "No trend data yet. The first scheduled collection has not run.")); return; }
+  const q = $("q").value.trim().toLowerCase();
+  chips($("levels"), ["all", "confirmed", "emerging", "watch"], level, v => level = v);
+  chips($("cats"), ["all", ...new Set(DATA.items.map(i => i.category))], cat, v => cat = v);
+  const items = DATA.items.filter(i => (level === "all" || i.level === level) && (cat === "all" || i.category === cat)
+    && (!q || i.name.toLowerCase().includes(q) || (i.description || "").toLowerCase().includes(q)));
+  items.forEach(i => list.appendChild(card(i)));
+  if (!items.length) list.appendChild(el("div", "empty", q ? "Nothing on today's list matches. Tap Look up for a live check." : "Nothing at this level today."));
+  if (q) {
+    const past = Object.entries(INDEX).filter(([id, e]) => e.name.toLowerCase().includes(q) && !DATA.items.some(i => i.id === id)).slice(0, 8);
+    if (past.length) { list.appendChild(el("h2", null, "Previously on the list"));
+      past.forEach(([id, e]) => { const last = e.points[e.points.length-1]; const c = el("div", "card");
+        c.appendChild(el("div", "name", e.name)); c.appendChild(el("div", "desc", "Last seen " + last[0] + " at score " + Math.round(last[1]) + " (" + last[2] + "), listed " + e.points.length + " days")); list.appendChild(c); }); }
+  }
+}
+
+const median = a => { const s = [...a].sort((x,y)=>x-y), n = s.length; return !n ? 0 : n % 2 ? s[(n-1)/2] : (s[n/2-1]+s[n/2])/2; };
+function win(v, floor) {
+  const n = v.length, prior = v.slice(Math.max(0, n-91), n-35); if (prior.length < 21) return null;
+  const base = Math.max(median(prior), floor), recent = mean(v.slice(-7));
+  let persistence = 0; for (let k = 0; k < 5; k++) { if (v.slice(n-7*(k+1), n-7*k).filter(x => x >= 1.3*base).length >= 4) persistence++; else break; }
+  return {base, recent, velocity: recent/base, persistence};
+}
+function analyze(v, floor) {
+  floor = floor || 1; const w = win(v, floor); if (!w) return null;
+  const l7 = v.slice(-7), sum = l7.reduce((a,b)=>a+b,0), peak = sum ? Math.max(...l7)/sum : 0;
+  let seasonal = false, lyv = null;
+  const ly = v.length >= 420 ? win(v.slice(0, v.length-364), floor) : null;
+  if (ly) { lyv = ly.velocity; seasonal = lyv >= 1.4 && w.velocity < lyv*1.5; }
+  return {recent: w.recent, baseline: w.base, velocity: +w.velocity.toFixed(2), persistence_weeks: w.persistence, peak_share: peak, seasonal, last_year_velocity: lyv == null ? null : +lyv.toFixed(2)};
+}
+
+function scoreLive(wiki, news, hn) {
+  const by = [];
+  if (wiki && wiki.velocity >= TH.min_velocity && wiki.recent >= TH.min_daily_views) by.push("wikipedia");
+  if (news && news.velocity >= TH.min_velocity && news.recent_count >= TH.min_news_articles) by.push("news");
+  if (hn && hn.recent >= TH.min_hn_stories && hn.velocity >= TH.min_velocity) by.push("hackernews");
+  const lead = wiki || news; if (!lead) return null;
+  const velocity = Math.max(...[wiki, news].filter(Boolean).map(m => m.velocity));
+  const backing = [[wiki,"wikipedia"],[news,"news"]].filter(p => p[0] && by.includes(p[1])).map(p => p[0].persistence_weeks);
+  const persistence = backing.length ? Math.min(...backing) : 0;
+  const seasonal = !!(wiki && wiki.seasonal), spike = lead.peak_share > TH.spike_peak_share;
+  let s = (velocity <= 1 ? 0 : Math.min(40, 40*Math.log2(velocity)/3)) + ({0:0,1:0,2:20,3:28}[by.length] ?? 35) + ({0:0,1:8,2:16}[persistence] ?? 25);
+  if (seasonal) s *= .5; if (spike) s *= .6;
+  const lvl = by.length >= TH.min_sources && persistence >= TH.min_weeks && !seasonal && !spike ? "confirmed" : by.length >= TH.min_sources && !seasonal && !spike ? "emerging" : "watch";
+  return {score: Math.min(100, s), level: lvl, sources: by, velocity, persistence_weeks: persistence, seasonal, spike};
+}
+
+const ymd = d => d.toISOString().slice(0,10).replace(/-/g, "");
+async function getJSON(u) { const r = await fetch(u); if (!r.ok) throw new Error(r.status); return r.json(); }
+
+async function lookup() {
+  const term = $("q").value.trim(), host = $("live"); if (!term) return;
+  host.replaceChildren(el("div", "note", "Checking live sources for " + term));
+  $("go").disabled = true;
+  const errors = []; let wiki = null, news = null, hn = null, sparkVals = [], title = null, desc = "", url = "";
+  try {
+    const os = await getJSON("https://en.wikipedia.org/w/api.php?action=opensearch&limit=1&namespace=0&format=json&origin=*&search=" + encodeURIComponent(term));
+    title = os[1] && os[1][0];
+    if (title) {
+      const end = new Date(Date.now() - 864e5), start = new Date(end - 470*864e5);
+      const pv = await getJSON("https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/" + encodeURIComponent(title.replace(/ /g, "_")) + "/daily/" + ymd(start) + "/" + ymd(end));
+      const got = {}; pv.items.forEach(i => got[i.timestamp.slice(0,8)] = i.views);
+      const vals = []; for (let d = new Date(start); d <= end; d = new Date(+d + 864e5)) vals.push(got[ymd(d)] || 0);
+      while (vals.length && vals[vals.length-1] === 0) vals.pop();
+      wiki = analyze(vals); sparkVals = vals.slice(-90);
+      try { const s = await getJSON("https://en.wikipedia.org/api/rest_v1/page/summary/" + encodeURIComponent(title.replace(/ /g, "_"))); desc = s.description || ""; url = s.content_urls.desktop.page; } catch (e) {}
+    } else errors.push("wikipedia: no matching article");
+  } catch (e) { errors.push("wikipedia: " + e.message); }
+  const name = title ? title.replace(/\s*\(.*?\)\s*$/, "") : term;
+  try {
+    const now = Math.floor(Date.now()/1000), q = encodeURIComponent('"' + name + '"');
+    const cnt = async (a, b) => (await getJSON("https://hn.algolia.com/api/v1/search?query=" + q + "&tags=story&hitsPerPage=0&numericFilters=created_at_i%3E" + a + ",created_at_i%3C" + b)).nbHits;
+    const r = await cnt(now - 7*86400, now), p = (await cnt(now - 35*86400, now - 7*86400)) / 4;
+    hn = {recent: r, velocity: +(r / Math.max(p, .5)).toFixed(2)};
+  } catch (e) { errors.push("hackernews: " + e.message); }
+  try {
+    const g = await getJSON("https://api.gdeltproject.org/api/v2/doc/doc?mode=timelinevolraw&format=json&timespan=3m&query=" + encodeURIComponent('"' + name + '"'));
+    const pts = (g.timeline && g.timeline[0] && g.timeline[0].data) || [];
+    if (pts.length >= 56) { news = analyze(pts.map(p => p.norm ? p.value/p.norm : 0), 1e-7); news.recent_count = pts.slice(-7).reduce((a,p)=>a+p.value,0); }
+  } catch (e) { errors.push("news: not reachable from the browser, included in the daily run"); }
+  $("go").disabled = false;
+  const res = scoreLive(wiki, news, hn);
+  if (!res) { host.replaceChildren(el("div", "note", "No usable data found for " + term + ". Try a more specific name.")); return; }
+  const qs = encodeURIComponent(name);
+  host.replaceChildren(card(Object.assign(res, {id: title || term, name, description: desc, category: "", wikipedia: wiki, news, hackernews: hn, spark: sparkVals, source_errors: errors,
+    links: {wikipedia: url, news: "https://news.google.com/search?q=" + qs, google_trends: "https://trends.google.com/trends/explore?geo=US&q=" + qs, hackernews: "https://hn.algolia.com/?q=" + qs}}), true));
+}
+
+function showBacktest(b) {
+  if (!b || !b.strict_rule || b.strict_rule.hit_rate == null) return;
+  const host = $("backtest"); host.appendChild(el("h2", null, "Backtest"));
+  const c = el("div", "card"), t = el("table");
+  row(t, "Passed the strict rule", b.strict_rule.held + " of " + b.strict_rule.count + " held (" + Math.round(b.strict_rule.hit_rate*100) + "%)");
+  if (b.rejected_by_rule.hit_rate != null) row(t, "Rejected by the rule", b.rejected_by_rule.held + " of " + b.rejected_by_rule.count + " held (" + Math.round(b.rejected_by_rule.hit_rate*100) + "%)");
+  row(t, "Dates tested", String(b.dates.length));
+  c.appendChild(t); c.appendChild(el("div", "note", "Wikipedia data only. " + b.definition + ".")); host.appendChild(c);
+}
+
+async function init() {
+  try { DATA = await getJSON("data/trends.json"); } catch (e) { DATA = null; }
+  try { INDEX = await getJSON("data/index.json"); } catch (e) {}
+  if (DATA) {
+    const age = Math.floor((Date.now() - new Date(DATA.generated_at)) / 36e5);
+    $("asof").textContent = "Data through " + DATA.as_of + ", updated " + (age < 1 ? "within the hour" : age + " hours ago") + ". " + DATA.counts.confirmed + " confirmed, " + DATA.counts.emerging + " emerging.";
+    Object.entries(DATA.source_status).forEach(([k, v]) => { const s = el("span"); s.appendChild(el("i", "dot" + (v === "ok" ? "" : " bad"))); s.appendChild(document.createTextNode(k + (v === "ok" ? "" : ": " + v))); $("status").appendChild(s); });
+    if (age > 48) $("status").appendChild(el("span", null, "Warning: data is stale, the daily run may have failed."));
+  } else $("asof").textContent = "Waiting for the first collection run.";
+  render();
+  try { showBacktest(await getJSON("data/backtest.json")); } catch (e) {}
+}
+$("q").addEventListener("input", render);
+$("q").addEventListener("keydown", e => { if (e.key === "Enter") lookup(); });
+$("go").addEventListener("click", lookup);
+init();
+</script>
+</body>
+</html>

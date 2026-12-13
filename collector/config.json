@@ -1,0 +1,21 @@
+{
+  "thresholds": {
+    "min_sources": 2,
+    "min_weeks": 2,
+    "min_velocity": 1.5,
+    "min_daily_views": 2000,
+    "min_news_articles": 5,
+    "min_hn_stories": 3,
+    "spike_peak_share": 0.5
+  },
+  "limits": {"wiki_candidates": 45, "google_candidates": 15},
+  "watchlist": {
+    "mental health": {"weight": 1.3, "keywords": ["therapy", "psycholog", "mental health", "counsel", "anxiety", "depress", "adhd", "neurofeedback", "psychiatr", "trauma", "addiction", "disorder"]},
+    "faith": {"weight": 1.2, "keywords": ["christian", "church", "theolog", "bible", "pastor", "catholic", "evangelical", "religio"]},
+    "marriage and family": {"weight": 1.2, "keywords": ["marriage", "divorce", "parenting", "fatherhood", "family", "masculin"]},
+    "publishing and media": {"weight": 1.15, "keywords": ["author", "podcast", "publishing", "book", "novel", "newsletter"]},
+    "software and ai": {"weight": 1.15, "keywords": ["software", "artificial intelligence", "language model", "startup", "app ", "programming", "chatbot"]},
+    "business and markets": {"weight": 1.1, "keywords": ["company", "corporation", "stock", "econom", "market", "retail", "brand", "product"]},
+    "health": {"weight": 1.1, "keywords": ["health", "medicine", "drug", "supplement", "diet", "disease", "medical"]}
+  }
+}
