@@ -1,8 +1,8 @@
-"""Shared fetching and scoring logic for the trend finder. Standard library only."""
+"""Shared fetching and scoring logic for Atomic Trends. Standard library only."""
 import json, math, time, urllib.parse, urllib.request, xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta, timezone
 
-UA = "TrendFinder/1.0 (personal trend dashboard; github actions)"
+UA = "AtomicTrends/1.0 (https://github.com/NodivOS/trend-finder; personal trend dashboard)"
 WIKI = "https://wikimedia.org/api/rest_v1/metrics/pageviews"
 SKIP_PREFIX = ("Special:", "Wikipedia:", "Portal:", "File:", "Help:", "Category:",
                "Template:", "Talk:", "User:", "Draft:", "List_of_", "Deaths_in_")
@@ -20,6 +20,8 @@ def http_json(url, retries=3, pause=2.0):
                 return json.loads(r.read().decode("utf-8", "replace"))
         except Exception as e:  # network or parse failure: retry, then give up on this call
             last = e
+            if getattr(e, "code", None) == 404:
+                break  # no data for this item; retrying will not help
             time.sleep(pause * (i + 1))
     raise RuntimeError(f"fetch failed: {url} ({last})")
 
@@ -38,7 +40,7 @@ def skip_title(t):
 def wiki_top(day):
     """Top viewed English Wikipedia articles for one day -> {title: views}."""
     url = f"{WIKI}/top/en.wikipedia/all-access/{day:%Y/%m/%d}"
-    arts = http_json(url, retries=1)["items"][0]["articles"]
+    arts = http_json(url)["items"][0]["articles"]
     return {a["article"]: a["views"] for a in arts if not skip_title(a["article"])}
 
 

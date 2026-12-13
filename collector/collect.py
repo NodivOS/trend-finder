@@ -33,6 +33,7 @@ def wiki_candidates(as_of, top_today, cfg, log):
             days[d] = T.wiki_top(d)
         except Exception as e:
             log.append(f"wiki top {d}: {e}")
+        time.sleep(0.2)
     recent_days = [d for d in days if (as_of - d).days < 7]
     base_days = [d for d in days if (as_of - d).days >= 21]  # oldest two weeks, so 3 week old rises still rank
     if len(recent_days) < 5 or len(base_days) < 10:
@@ -127,6 +128,9 @@ def main():
     except Exception as e:
         status["google"] = f"failed: {e}"
     ordered = list(dict.fromkeys(candidates + list(google_by_title)))
+    print(f"as of {as_of}; candidates: {len(candidates)} wikipedia, {len(google_by_title)} google; status: {status}", flush=True)
+    for line in log[:10]:
+        print("  note:", line, flush=True)
     if not ordered:
         raise SystemExit("No candidates from any source. Nothing written.")
 

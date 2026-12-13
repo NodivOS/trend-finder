@@ -33,8 +33,8 @@ jobs:
         run: python collector/backtest.py
       - name: Save results
         run: |
-          git config user.name "trend-finder"
-          git config user.email "trend-finder@users.noreply.github.com"
+          git config user.name "atomic-trends"
+          git config user.email "atomic-trends@users.noreply.github.com"
           git add docs/data
           git diff --cached --quiet || git commit -m "Trend data $(date -u +%F)"
           git push

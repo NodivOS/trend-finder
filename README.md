@@ -1,4 +1,4 @@
-# Trend Finder
+# Atomic Trends
 
 Personal trend dashboard. No AI. A scheduled GitHub Actions job collects public data once a day,
 scores it with fixed rules, and publishes a page from the `docs` folder.
