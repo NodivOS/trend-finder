@@ -105,7 +105,7 @@ def build_dossier(title, as_of, cfg, google=None):
         "level": result["level"], "score": round(min(100.0, result["score"] * weight), 1),
         "raw_score": result["score"], "sources": result["sources"],
         "velocity": result["velocity"], "persistence_weeks": result["persistence_weeks"],
-        "seasonal": result["seasonal"], "spike": result["spike"], "lead": lead,
+        "seasonal": result["seasonal"], "spike": result["spike"], "new_topic": result["new_topic"], "lead": lead,
         "wikipedia": wiki, "news": news, "hackernews": hn,
         "google": {"traffic": google["traffic"], "news": google["news"][:3]} if google else None,
         "spark": spark, "news_spark": news_spark, "source_errors": errors,

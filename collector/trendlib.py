@@ -225,7 +225,11 @@ def score_trend(wiki, news, hn, in_google, cfg):
         score *= 0.5
     if spike:
         score *= 0.6
-    if len(confirmed_by) >= t["min_sources"] and persistence >= t["min_weeks"] and not seasonal and not spike:
+    new_topic = bool(wiki and wiki["baseline"] < t["min_baseline_views"])
+    if new_topic:
+        score *= 0.75  # no history to compare against, so the rise itself is weaker evidence
+    if (len(confirmed_by) >= t["min_sources"] and persistence >= t["min_weeks"] and not seasonal and not spike
+            and not new_topic):
         level = "confirmed"
     elif len(confirmed_by) >= t["min_sources"] and not seasonal and not spike:
         level = "emerging"
@@ -233,7 +237,7 @@ def score_trend(wiki, news, hn, in_google, cfg):
         level = "watch"
     return {"score": round(min(100.0, score), 1), "level": level, "sources": confirmed_by,
             "velocity": round(velocity, 2), "persistence_weeks": persistence,
-            "seasonal": seasonal, "spike": spike}
+            "seasonal": seasonal, "spike": spike, "new_topic": new_topic}
 
 
 def categorize(text, cfg):

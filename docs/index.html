@@ -81,7 +81,7 @@ const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls)
 const fmt = n => n == null ? "n/a" : n >= 1e6 ? (n/1e6).toFixed(1)+"M" : n >= 1e3 ? (n/1e3).toFixed(1)+"k" : String(Math.round(n));
 const mean = a => a.length ? a.reduce((x,y)=>x+y,0)/a.length : 0;
 let DATA = null, INDEX = {}, level = "all", cat = "all";
-const TH = {min_sources:2,min_weeks:2,min_velocity:1.5,min_daily_views:2000,min_news_articles:5,min_hn_stories:3,spike_peak_share:0.5};
+const TH = {min_baseline_views:300,min_sources:2,min_weeks:2,min_velocity:1.5,min_daily_views:2000,min_news_articles:5,min_hn_stories:3,spike_peak_share:0.5};
 
 function spark(vals, color) {
   const ns = "http://www.w3.org/2000/svg", s = document.createElementNS(ns, "svg");
@@ -109,11 +109,12 @@ function card(it, live) {
   if (it.category && it.category !== "general") r.appendChild(el("span", "tag", it.category));
   if (it.seasonal) r.appendChild(el("span", "tag", "seasonal"));
   if (it.spike) r.appendChild(el("span", "tag", "one day spike"));
+  if (it.new_topic) r.appendChild(el("span", "tag", "new, no history"));
   m.appendChild(r);
   top.appendChild(sc); top.appendChild(m); c.appendChild(top);
   c.appendChild(spark(it.spark, getComputedStyle(document.documentElement).getPropertyValue("--accent").trim()));
   const d = el("div", "detail"), t = el("table");
-  row(t, "Rise vs own baseline", it.velocity + "x");
+  row(t, "Rise vs own baseline", it.new_topic ? "new topic, little prior interest to compare" : it.velocity + "x");
   row(t, "Weeks above baseline", String(it.persistence_weeks));
   if (it.wikipedia) { row(t, "Wikipedia views per day", fmt(it.wikipedia.recent) + " now, " + fmt(it.wikipedia.baseline) + " before");
     if (it.wikipedia.last_year_velocity != null) row(t, "Same week last year", it.wikipedia.last_year_velocity + "x its baseline then"); }
@@ -188,9 +189,10 @@ function scoreLive(wiki, news, hn) {
   const persistence = backing.length ? Math.min(...backing) : 0;
   const seasonal = !!(wiki && wiki.seasonal), spike = lead.peak_share > TH.spike_peak_share;
   let s = (velocity <= 1 ? 0 : Math.min(40, 40*Math.log2(velocity)/3)) + ({0:0,1:0,2:20,3:28}[by.length] ?? 35) + ({0:0,1:8,2:16}[persistence] ?? 25);
-  if (seasonal) s *= .5; if (spike) s *= .6;
-  const lvl = by.length >= TH.min_sources && persistence >= TH.min_weeks && !seasonal && !spike ? "confirmed" : by.length >= TH.min_sources && !seasonal && !spike ? "emerging" : "watch";
-  return {score: Math.min(100, s), level: lvl, sources: by, velocity, persistence_weeks: persistence, seasonal, spike};
+  const newTopic = !!(wiki && wiki.baseline < TH.min_baseline_views);
+  if (seasonal) s *= .5; if (spike) s *= .6; if (newTopic) s *= .75;
+  const lvl = by.length >= TH.min_sources && persistence >= TH.min_weeks && !seasonal && !spike && !newTopic ? "confirmed" : by.length >= TH.min_sources && !seasonal && !spike ? "emerging" : "watch";
+  return {score: Math.min(100, s), level: lvl, sources: by, velocity, persistence_weeks: persistence, seasonal, spike, new_topic: newTopic};
 }
 
 const ymd = d => d.toISOString().slice(0,10).replace(/-/g, "");

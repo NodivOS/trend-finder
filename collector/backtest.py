@@ -1,7 +1,7 @@
 """Backtest: apply the strict rule to past dates and measure how often flagged trends held.
 
 Uses Wikipedia only, because it has full daily history. A trend "held" when its average views
-15 to 42 days after the flag date were still at least 1.3x its baseline from before the rise.
+15 to 42 days after the flag date were at least 1.3x its earlier baseline and at least 30% of the flagged week.
 
 Usage: python collector/backtest.py            (8 weekly dates ending 49 days ago)
        python collector/backtest.py 2026-09-01 2026-10-01
@@ -29,10 +29,12 @@ def run_date(as_of, cfg):
         if not m or m["velocity"] < t["min_velocity"] or m["recent"] < t["min_daily_views"]:
             continue
         strict = (m["persistence_weeks"] >= t["min_weeks"] and not m["seasonal"]
-                  and m["peak_share"] <= t["spike_peak_share"])
+                  and m["peak_share"] <= t["spike_peak_share"] and m["baseline"] >= t["min_baseline_views"])
         after = T.mean(future[14:])
+        held = after >= 1.3 * max(m["baseline"], 1.0) and after >= 0.3 * m["recent"]
         rows.append({"title": title, "date": as_of.isoformat(), "flagged": strict,
-                     "velocity": m["velocity"], "held": after >= 1.3 * max(m["baseline"], 1.0),
+                     "new_topic": m["baseline"] < t["min_baseline_views"],
+                     "velocity": m["velocity"], "held": held,
                      "after_ratio": round(after / max(m["baseline"], 1.0), 2)})
     return rows
 
@@ -59,9 +61,10 @@ def main():
 
     summary = {"generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                "dates": [d.isoformat() for d in dates],
-               "definition": "held = average views 15 to 42 days later still at least 1.3x the earlier baseline",
+               "definition": "held = average views 15 to 42 days later at least 1.3x the earlier baseline and at least 30% of the flagged week",
                "strict_rule": rate([x for x in rows if x["flagged"]]),
-               "rejected_by_rule": rate([x for x in rows if not x["flagged"]]),
+               "rejected_by_rule": rate([x for x in rows if not x["flagged"] and not x["new_topic"]]),
+               "new_topics": rate([x for x in rows if x["new_topic"]]),
                "rows": rows}
     os.makedirs(DATA, exist_ok=True)
     with open(os.path.join(DATA, "backtest.json"), "w") as f:
