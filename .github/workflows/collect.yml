@@ -5,6 +5,10 @@ on:
     - cron: "23 11 * * *"   # every day, about 4:23 am Denver time
   workflow_dispatch:
     inputs:
+      diagnose_only:
+        description: "Only check that sources respond"
+        type: boolean
+        default: false
       backtest:
         description: "Also run the backtest (slow)"
         type: boolean
@@ -26,12 +30,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Check sources
+        run: python collector/diagnose.py
       - name: Collect and score
+        if: ${{ !inputs.diagnose_only }}
+        timeout-minutes: 30
         run: python collector/collect.py
       - name: Backtest
-        if: ${{ inputs.backtest }}
+        if: ${{ inputs.backtest && !inputs.diagnose_only }}
+        timeout-minutes: 30
         run: python collector/backtest.py
       - name: Save results
+        if: ${{ !inputs.diagnose_only }}
         run: |
           git config user.name "atomic-trends"
           git config user.email "atomic-trends@users.noreply.github.com"

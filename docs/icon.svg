@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="sweep" cx="256" cy="256" r="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4fc3ae" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#4fc3ae" stop-opacity="0.6"/>
+    </radialGradient>
+    <radialGradient id="dot" cx="0.38" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#f4b36a"/>
+      <stop offset="1" stop-color="#c8681a"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="#f4f1ea"/>
+  <path d="M256 256 L256 80 A176 176 0 0 1 380.5 131.5 Z" fill="url(#sweep)"/>
+  <g fill="none" stroke="#0f6b5c" stroke-opacity="0.35" stroke-width="2">
+    <circle cx="256" cy="256" r="120"/>
+    <circle cx="256" cy="256" r="66"/>
+    <path d="M80 256 H432 M256 80 V432"/>
+  </g>
+  <circle cx="256" cy="256" r="176" fill="none" stroke="#0f6b5c" stroke-width="12"/>
+  <path d="M256 256 L374 138" stroke="#0f6b5c" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="256" cy="256" r="17" fill="#0f6b5c"/>
+  <circle cx="380.5" cy="131.5" r="28" fill="url(#dot)"/>
+</svg>
