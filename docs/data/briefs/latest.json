@@ -1,0 +1,278 @@
+{
+  "generated_at": "2026-12-13T17:59:04+00:00",
+  "week_of": "2026-12-07",
+  "method": "Used 2 collector leads (Warren Buffett and JSON-LD); the other 48 were celebrity, crime, sports or entertainment with no commercial angle. Ran 20 discovery searches and read source pages through a fetching agent; one news page (FinancialContent) returned its homepage and was dropped, and some legal summaries were AI written, so the Colorado item rests on the official legislature page.",
+  "items": [
+    {
+      "title": "Colorado limits AI in psychotherapy (HB26 1195)",
+      "kinds": [
+        "product to make",
+        "content"
+      ],
+      "signal": "Fact: Colorado HB26 1195, Psychotherapy Artificial Intelligence Restrictions, was signed June 3, 2026 and took effect August 12, 2026. It passed the House 62 to 0 and the Senate 33 to 2. Fact: Illinois (signed August 1, 2025), Nevada (effective July 1, 2025) and Maine (signed April 13, 2026) have similar laws, and Idaho and Nebraska passed chatbot safety acts effective July 2027 per a clinician blog. Fact: Colorado's broader AI law was replaced by SB 26 189, signed May 14, 2026, effective January 1, 2027.",
+      "what_is_happening": "Colorado therapists may not let an AI system hold therapeutic conversations with clients without their real time involvement, and may not use AI generated treatment plans or recommendations without reviewing and approving them. AI for administrative support is allowed if the clinician reviews the output. Recording or transcribing a session with AI now requires advance disclosure of the purpose and written, informed consent that the client can refuse without losing care. Clinicians must tell clients about these limits at first contact. Violations go to the DORA licensing boards, and some marketing claims become deceptive trade practices under the Colorado Consumer Protection Act.",
+      "why": "Fact: legislators acted after AI chatbots were marketed for emotional support with no clinical oversight, and the bill passed with near unanimous votes. Interpretation: states are converging on one pattern, which is AI as a clinician's tool with consent, never AI as the therapist. Speculation: more states will copy the Illinois and Colorado wording in 2027 sessions, which would make consent and disclosure paperwork a standing requirement nationally.",
+      "product_angle": "Buyers: Colorado solo and group practices that already use AI note takers (ambient scribes) and now need a written consent, an intake disclosure, and a documented review step. What exists: the scribe vendors supply generic consent language, and law firms publish alerts, but a plain Colorado specific kit written by a practicing Colorado clinician is thin. Price points: compliance templates for therapists commonly sell in the tens of dollars, and a short CE style training could sell for more; I could not confirm specific competitor prices. What it takes: a consent form, an intake disclosure paragraph, a review checklist, and a short explainer, reviewed once by a Colorado health lawyer. A next step is a small app feature that logs consent and revocation per client. Edge: Eddie is a Colorado practice owner who builds software and has a podcast audience, which is credibility a vendor lacks. Risk: the law firm and vendor content is free.",
+      "investing_angle": "Limited. Exposed companies are AI scribe and therapy platform vendors, mostly private. Among public names, Talkspace (TALK) and Teladoc's BetterHelp (TDOC) operate under these rules but the law restricts AI replacing therapists, which they do not currently sell in Colorado as far as these sources show. No clear public market exposure worth tracking.",
+      "case_against": "The market is small: one state's therapists, and the required documents are short enough that many clinicians will copy a free template from their scribe vendor, professional association or a law firm alert. Licensing boards and associations may publish official model consent language, which would make a paid kit redundant overnight. Penalty figures circulating online come from AI written summaries, not the statute, so fear based marketing would be on weak ground. Also, the legal summaries Eddie would rely on are partly from AI generated sites, so the kit needs a lawyer's review before sale.",
+      "verdict": "pursue",
+      "confidence": "medium",
+      "time_horizon": "now, and growing over 1 to 2 years as other states copy it",
+      "sources": [
+        {
+          "title": "Colorado General Assembly: HB26 1195 Psychotherapy Artificial Intelligence Restrictions",
+          "url": "https://leg.colorado.gov/bills/hb26-1195"
+        },
+        {
+          "title": "Snell and Wilmer: Preparing for the Convergence of SB 24 205, HB 26 1139, and HB 26 1195",
+          "url": "https://www.swlaw.com/publication/preparing-for-the-convergence-of-sb-24-205-hb-26-1139-and-hb-26-1195-three-new-colorado-laws-targeting-ai-in-healthcare/"
+        },
+        {
+          "title": "LawFuel: Colorado's AI Act Is Dead. Long Live Colorado's AI Act.",
+          "url": "https://www.lawfuel.com/colorado-ai-act-2026-sb-26-189/"
+        },
+        {
+          "title": "Mental Wealth Solutions: AI Therapy State Law Draws the Line in 2026",
+          "url": "https://mentalwealthsolutions.org/blog/ai-therapy-state-law-line-2026"
+        }
+      ]
+    },
+    {
+      "title": "Federal Reserve raises rates as hiring stalls",
+      "kinds": [
+        "investing",
+        "watch"
+      ],
+      "signal": "Fact: on December 9, 2026 the FOMC raised the federal funds target range by a quarter point to 4.00 to 4.25 percent, a 12 to 0 vote, citing strong growth, robust capital investment and elevated inflation. Fact: October PCE inflation was 3.8 percent year over year (Kiplinger). Fact: November payrolls were essentially unchanged at minus 6,000, September and October were revised down a combined 78,000, unemployment was 4.0 percent, and health care added 17,000 jobs against a 12 month average of 30,000 (BLS, December 4). Fact: the 10 year Treasury yield was about 5.0 percent on December 7 and 8.",
+      "what_is_happening": "The Fed is raising rates for a second time this cycle (after a September increase and an October pause) even though payroll growth has stalled. Commentary on the new projections points to two or more further increases in 2027. Housing is weakening: existing home sales fell 6.2 percent in November and 14.7 percent from a year earlier, per NAR via Kiplinger.",
+      "why": "Fact: the Fed statement names strong activity, strong productivity and elevated inflation. Interpretation: KPMG's economist attributes much of the inflation pressure to the AI investment boom, including data center construction, rather than to consumers. Interpretation: the job market is soft in the headline number but unemployment is low and falling, which lets the Fed focus on inflation. Speculation: if payrolls stay flat into early 2027, the projected hikes may not happen.",
+      "product_angle": "No direct product angle. Indirectly, higher rates raise the cost of any business borrowing and keep mortgage driven household budgets tight, which can soften demand for cash pay services.",
+      "investing_angle": "Exposure, not advice. Rate sensitive groups: homebuilders and housing (ITB, XHB), real estate investment trusts (VNQ), utilities (XLU, which was the weakest S&P sector on December 8), and long duration Treasuries (TLT) all tend to move against rising yields. Banks (KBE) can benefit from wider lending margins but also face credit risk if housing weakens. Short term Treasury bills and money market yields rise with the funds rate, which matters for cash holders. What may be priced in: the December hike was fully expected by markets per Kiplinger and KPMG; the open question is whether 2027 hikes happen, which futures will already reflect.",
+      "case_against": "This is the most widely watched number in finance, so Eddie has no informational edge here, and the move was fully expected. Fed projections a year out have a poor record, and a stalled job market plus a housing slump argue the 2027 hikes may never come. Acting on Fed news usually means reacting to what professionals have already traded.",
+      "verdict": "watch",
+      "confidence": "high",
+      "time_horizon": "now through mid 2027",
+      "sources": [
+        {
+          "title": "Federal Reserve: Federal Reserve issues FOMC statement, December 9, 2026",
+          "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        },
+        {
+          "title": "U.S. Bureau of Labor Statistics: Employment Situation Summary, November 2026",
+          "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+        },
+        {
+          "title": "Kiplinger: December Fed Meeting: Updates and Commentary",
+          "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+        },
+        {
+          "title": "KPMG: Fed hikes, signals more to come",
+          "url": "https://kpmg.com/us/en/articles/2026/december-2026-fed-primer.html"
+        },
+        {
+          "title": "Medical Daily: Health Care Added 17,000 Jobs in November",
+          "url": "https://www.medicaldaily.com/health-care-jobs-november-2026-slowdown-482176"
+        }
+      ]
+    },
+    {
+      "title": "Bible sales at a 21 year high",
+      "kinds": [
+        "product to make",
+        "content"
+      ],
+      "signal": "Fact: about 19.1 million Bibles sold in the US in 2025 per Circana BookScan, up 12 percent from 2024, double 2019 units and the highest in 21 years (Publishers Weekly, Lifeway). Fact: September 2025 alone sold 2.4 million, up 36 percent from a year earlier (Christian Today). Fact: UK Bible sales by value rose from 2.7 million pounds in 2019 to 6.3 million pounds in 2025 per Nielsen BookScan. Fact: YouVersion reported 150 million installs in 2025, up from 100 million in 2023 (via Lifeway).",
+      "what_is_happening": "Print Bible buying has risen for several years, with growth in study Bibles, journaling and notetaking Bibles, children's Bibles, and accessible editions for first time readers. Publishers describe more first time and younger buyers. HarperCollins Christian Publishing reports a third straight year of double digit growth across formats.",
+      "why": "Fact: publishers say first time buyers, especially younger adults, drive part of the growth. Interpretation: the September 2025 spike followed the Charlie Kirk assassination, which suggests news events drive bursts. Speculation: talk of a youth religious revival is popular but none of these sources offers attendance data, and Lifeway's own research shows Bible reading among churchgoers rising far less than sales. Bias note: Lifeway publishes Bibles and benefits from the growth story; Aleteia and Christian Today are faith outlets.",
+      "product_angle": "Buyers: first time Bible readers, especially younger adults, who want guidance on how to read and apply it, and Christian families. What exists: a crowded market of study Bibles, devotionals and apps (YouVersion is free and dominant), and many journaling products. Edge for Eddie: as a therapist, author and podcaster, a companion book, workbook or guided journal that joins scripture reading with evidence based mental health skills (anxiety, grief, marriage) is a defensible niche that publishers are actively buying into. Cost to make: his time plus editing and design; self publishing or a pitch to a Christian imprint. Price points: devotionals and workbooks typically sell in the 15 to 25 dollar range; I did not confirm a specific category average.",
+      "investing_angle": "Little direct exposure. The big Bible publishers sit inside larger companies: HarperCollins Christian Publishing is part of News Corp (NWSA), and Lifeway is a nonprofit entity. The Bible sales boost is too small a share of News Corp revenue to matter for the stock.",
+      "case_against": "Growth may be partly a post pandemic and news driven surge that cools; units are still small relative to the whole book market. A sale is not a reader, and Lifeway's own surveys show reading habits moving far less than purchases. The faith self help shelf is crowded with established names and church backed publishers with built in distribution, and Christian readers can be wary of therapy framed content. Free apps and podcasts like Bible in a Year compete for the same attention.",
+      "verdict": "pursue",
+      "confidence": "medium",
+      "time_horizon": "1 to 3 years",
+      "sources": [
+        {
+          "title": "Publishers Weekly: Bible Sales Hit Records in U.S., U.K.",
+          "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/religion/article/99415-bible-sales-hit-records-in-us-and-uk.html"
+        },
+        {
+          "title": "Lifeway Newsroom: Bible sales growth brings opportunities for churches",
+          "url": "https://news.lifeway.com/2026/03/23/bible-sales-growth-brings-opportunities-for-churches/"
+        },
+        {
+          "title": "Christian Today: Bible sales surge to record levels among Gen Z on both sides of the Atlantic",
+          "url": "https://www.christiantoday.com/news/bible-sales-surge-to-record-levels-among-gen-z-on-both-sides-of-the-atlantic"
+        },
+        {
+          "title": "Aleteia: 2025's hottest book? The Bible",
+          "url": "https://aleteia.org/2026/01/12/2025s-hottest-book-the-bible/"
+        }
+      ]
+    },
+    {
+      "title": "Oral GLP-1 weight loss pills scale up",
+      "kinds": [
+        "investing",
+        "content"
+      ],
+      "signal": "Fact: weekly US prescriptions reached about 185,000 for Novo Nordisk's Wegovy pill and 69,189 for Lilly's Foundayo in the week reported December 11, 2026 (IQVIA via Fierce Pharma). Fact: Foundayo went from about 19,550 weekly scripts in early July to about 69,000 by November. Fact: Lilly Q3 2026 revenue was 24.4 billion dollars, up 39 percent, with Foundayo at 184 million dollars and full year guidance raised to 91 to 92 billion dollars. Fact: Novo's Wegovy pill booked about 5.39 billion Danish kroner (about 811 million dollars) in Q3. Fact: FDA approved a 25 mg Ozempic pill for type 2 diabetes, announced December 3, 2026, with US launch expected January 2027.",
+      "what_is_happening": "Obesity drugs are moving from injections to daily pills. Oral drugs are about 17 percent of the obesity market per Jefferies, with Novo holding about 73 percent of oral prescriptions and Lilly about 27 percent, while Lilly leads the total obesity market. Lilly cut self pay starter prices for Foundayo to 149 to 199 dollars a month in September, and a Medicare bridge program with a 50 dollar copay began July 1, 2026.",
+      "why": "Fact: pills remove the needle and cold storage barrier, and cash pay prices have fallen. Interpretation: Medicare coverage and direct to consumer cash channels are widening the buyer pool. Speculation: as prices fall further, the market grows in patients faster than in dollars; Lilly reported realized prices down 15 percent in Q3 while volume rose 53 percent.",
+      "product_angle": "No strong product to sell or make for Eddie. A content angle exists: patients on GLP-1 drugs face appetite, body image, and identity changes, and clinicians have flagged eating related concerns, so a careful episode or resource on the psychological side is timely. Supplement and companion products marketed to GLP-1 users are already crowded and carry claims risk.",
+      "investing_angle": "Exposure, not advice. Eli Lilly (LLY) and Novo Nordisk (NVO) are the direct players. Lilly already trades as the obesity leader, and its raised guidance is public. Novo leads in pills but has lost total market share to Lilly's tirzepatide. Indirect exposure: telehealth cash pay prescribers such as Hims and Hers (HIMS), and generic entrants such as Sandoz, which has a tirzepatide autoinjector filing accepted by FDA. Falling prices are a risk to revenue per patient for both leaders.",
+      "case_against": "This is the most crowded trade in health care; every analyst tracks weekly scripts, so the numbers here are already priced. Foundayo missed Q3 consensus by about 50 million dollars per Jefferies and its weekly scripts plateaued near 69,000 in November. Price cuts, Medicare price negotiation, and coming generics compress margins. Weekly script data can also undercount Novo's partner channels, per Novo itself.",
+      "verdict": "watch",
+      "confidence": "high",
+      "time_horizon": "3 to 12 months",
+      "sources": [
+        {
+          "title": "Fierce Pharma: The Oral GLP-1 Tracker",
+          "url": "https://www.fiercepharma.com/pharma/oral-glp-1-tracker-launch-trajectories-lilly-foundayo-novo-wegovy-pill"
+        },
+        {
+          "title": "Eli Lilly: Lilly reports third quarter 2026 financial results",
+          "url": "https://investor.lilly.com/node/55191"
+        },
+        {
+          "title": "SEC: Novo Nordisk Form 6-K, December 2, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000353278/000117184326007864/f6k_120226.htm"
+        }
+      ]
+    },
+    {
+      "title": "Berkshire Hathaway after Buffett's death",
+      "kinds": [
+        "investing",
+        "watch"
+      ],
+      "signal": "Fact: Berkshire announced that Warren Buffett, Chairman Emeritus, died at 96; Greg Abel's tribute is dated December 1, 2026 (collector lead: Warren Buffett pageviews). Fact: Howard Buffett became Chairman on September 18, 2026, and Abel has been CEO since the start of 2026. Fact: Berkshire repurchased no shares in 2025 and 235 million dollars in Q1 2026 (10 Q), then about 9.6 billion dollars in Q3 2026, more than Buffett's largest quarter of 9.3 billion in Q3 2020 (Motley Fool). Fact: Treasury bills were 339 billion dollars at March 31, 2026 (10 Q). Fact: Q3 2026 operating earnings were about 12.7 billion dollars, down about 6 percent, with insurance profits down 26 percent.",
+      "what_is_happening": "Berkshire is in its first year under a new CEO and lost its founder this month. Abel is buying back stock far faster than Buffett did while still holding a very large Treasury bill pile. Buffett's shares go to his three children to be distributed to family foundations over time.",
+      "why": "Fact: buybacks rose after the share price fell, and Fool reports they likely paused once Class A shares rose past about 878,000 dollars. Interpretation: Abel is signaling he will return capital when he judges the stock cheap, a shift in pace though not in principle. Speculation: commentators expect eventual portfolio pruning or a dividend; no source shows either decided.",
+      "product_angle": "No product angle. There is a content angle for a podcaster: Buffett's lessons on temperament, patience and long term thinking connect well to therapy and family topics.",
+      "investing_angle": "Exposure, not advice. Berkshire Hathaway (BRK.B, BRK.A). Fool listed BRK.B at about 560 dollars on December 11 with a 52 week range of about 464 to 597, and said the stock fell less than 1 percent on the news of his death, which suggests succession was already priced. Large holdings that could see selling if Berkshire trims include Apple (AAPL), American Express (AXP), Bank of America (BAC), Coca Cola (KO) and Chevron (CVX); no source shows planned sales. The foundation distribution of Buffett's stake over years is a slow supply of Class B shares.",
+      "case_against": "Buffett's death was the most anticipated succession in markets, the stock barely moved, and Abel has run operations for years, so there may be nothing new to act on. Record buybacks can also be read as a lack of better uses for 350 billion dollars of cash, and falling insurance profits weaken the core earnings engine. Many sources here are secondary (Motley Fool, FourWeekMBA) and some dates conflict.",
+      "verdict": "watch",
+      "confidence": "medium",
+      "time_horizon": "3 to 12 months",
+      "sources": [
+        {
+          "title": "Advisor Perspectives (Bloomberg): Read Berkshire's Statement and Greg Abel's Tribute to Buffett",
+          "url": "https://advisorperspectives.com/articles/2026/12/02/berkshires-statement-greg-abels-tribute-buffett"
+        },
+        {
+          "title": "The Motley Fool: Greg Abel Just Bought Back More Berkshire Stock in 1 Quarter Than Warren Buffett Ever Did",
+          "url": "https://www.fool.com/investing/2026/12/02/greg-abel-bought-back-more-berkshire-stock-1-quarter-warren-buffett-ever/"
+        },
+        {
+          "title": "SEC: Berkshire Hathaway Form 10-Q, quarter ended March 31, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001067983/000119312526202243/brka-20260331.htm"
+        },
+        {
+          "title": "FourWeekMBA: Abel's Berkshire Bought Back $9.6B of Stock in Q3",
+          "url": "https://fourweekmba.com/ai-abels-berkshire-bought-back-9-6b-of-stock-in-q3-2x-h1/"
+        }
+      ]
+    },
+    {
+      "title": "Medicare telehealth extended through 2027",
+      "kinds": [
+        "watch",
+        "product to make"
+      ],
+      "signal": "Fact: the Consolidated Appropriations Act, 2026 (HR 7148), signed February 3, 2026, extended Medicare telehealth flexibilities through December 31, 2027, including home as an originating site and audio only care, and continues to delay the in person visit requirement for tele mental health. Fact: on December 2, 2026 the Mental Health Liaison Group, including ACA, AAMFT, NASW and the Clinical Social Work Association, asked Congress to make the flexibilities permanent in a year end package. Fact: the CY2026 Physician Fee Schedule expanded the digital mental health treatment codes to FDA cleared devices for ADHD and made provisional telehealth services permanent.",
+      "what_is_happening": "Tele mental health for Medicare patients is secure through 2027 but not permanent, and the advocacy push for permanence is happening now. Medicare is slowly paying for prescription digital mental health devices used alongside ongoing treatment, so far only for limited conditions.",
+      "why": "Fact: Congress has extended telehealth in short increments since 2020, and the AAHD letter notes the flexibilities briefly lapsed during a government shutdown. Interpretation: short extensions keep practices exposed to cliff risk. Speculation: permanence for mental health is more likely than for other telehealth because the in person rule has bipartisan critics.",
+      "product_angle": "Weak for now. The digital treatment codes require FDA authorized devices, which a solo builder cannot realistically get, and only cover limited diagnoses. A smaller angle: a tracker or newsletter for practice owners on Medicare telehealth deadlines, though associations already provide this free. For Eddie's own practice, the main value is planning certainty through 2027.",
+      "investing_angle": "Exposure, not advice. Teladoc (TDOC), Talkspace (TALK), Hims and Hers (HIMS) and LifeStance Health (LFST) rely partly on telehealth rules; Medicare is a minority of their revenue. Permanence would remove a recurring headline risk, and the 2027 extension is already known to markets.",
+      "case_against": "Nothing changed this week except an advocacy letter, so this is a status check rather than a new trend. Letters like this are routine and often fail. The digital mental health codes have had low uptake since their creation, and adding ADHD devices does not change that much.",
+      "verdict": "watch",
+      "confidence": "high",
+      "time_horizon": "1 year, decision point by end of 2027",
+      "sources": [
+        {
+          "title": "Greenbaum, Rowe, Smith and Davis: Medicare Telehealth Flexibilities Extended Through 2027",
+          "url": "https://www.greenbaumlaw.com/news-insights/insights-alerts-medicare-telehealth-flexibilities-extended-through-2027-telehealth-gets-a-two-year-lifeline-in-fiscal-year-2026-spending-package"
+        },
+        {
+          "title": "AAHD: Medicare Telehealth Flexibilities, Seeking Permanent Legislative Extension",
+          "url": "https://aahd.us/2026/12/medicare-telehealth-flexibilities-seeking-permanent-legislative-extension/"
+        },
+        {
+          "title": "NASW: Highlights of the 2026 Medicare Physician Fee Schedule Final Rule",
+          "url": "https://www.socialworkers.org/Practice/Tips-and-Tools-for-Social-Workers/Highlights-of-the-2026-Medicare-Physician-Fee-Schedule-Final-Rule"
+        },
+        {
+          "title": "Sidley Austin: CMS Finalizes Key Medicare Reimbursement Policies for Telehealth, Chronic Disease, and Digital Health",
+          "url": "https://www.sidley.com/en/insights/newsupdates/2025/11/cms-finalizes-key-medicare-reimbursement-policies-for-telehealth-chronic-disease-and-digital-health"
+        }
+      ]
+    },
+    {
+      "title": "Video podcasts take the lead",
+      "kinds": [
+        "content"
+      ],
+      "signal": "Fact: US podcast ad revenue was 2.862 billion dollars in 2025, up 17.6 percent, per the IAB and PwC report (RBR, April 2026). Fact: YouTube reported 1 billion monthly podcast viewers in early 2025 (via Deloitte). Fact: Deloitte's Fall 2025 survey found 27 percent of US consumers watch video podcasts weekly, and Deloitte projects global podcast and video podcast ad revenue near 5 billion dollars in 2026. Fact: a Cumulus Media 2026 survey cited by Libsyn found 44 percent of weekly listeners name YouTube as their main podcast platform, against 14 percent for Spotify and 5 percent for Apple.",
+      "what_is_happening": "Podcast audiences have shifted toward watching, with YouTube now the leading podcast platform by most surveys and Spotify pushing video too. Advertising money is growing but concentrated: Edison data cited by Libsyn says the top 10 networks take about 60 percent of ad revenue.",
+      "why": "Fact: YouTube's recommendation engine helps new shows get discovered, and almost half of podcast viewers watch on a connected TV (Digiday via Deloitte). Interpretation: video makes clips shareable on short form platforms, which is now the main growth route for independent shows. Bias note: Libsyn and Podbean are hosting vendors that benefit from podcasting optimism.",
+      "product_angle": "For Eddie as a podcaster, not a product to sell. Adding full video episodes and clips on YouTube is the clearest growth lever. One person can do this with a camera or two and an editor, or with AI clipping tools. A product to sell to other therapists who podcast is possible but crowded with coaching offers.",
+      "investing_angle": "Exposure, not advice. Alphabet (GOOGL) through YouTube and Spotify (SPOT) are the main platforms; iHeartMedia (IHRT) and SiriusXM (SIRI) own large audio networks. Podcast revenue is a small part of Alphabet, so this does not move that stock. The shift toward YouTube is widely reported and likely priced.",
+      "case_against": "Video raises production cost and time, and only about a third of independent creators publish full video per one survey cited by Libsyn. Ad dollars are concentrated in the biggest networks, so small shows may see more views without more income. Survey numbers vary widely by vendor and method, and several stats here come from interested parties.",
+      "verdict": "watch",
+      "confidence": "medium",
+      "time_horizon": "now through 2027",
+      "sources": [
+        {
+          "title": "Deloitte Insights: Video podcasts reach, TMT Predictions 2026",
+          "url": "https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2026/video-podcasts-reach.html"
+        },
+        {
+          "title": "RBR: IAB: Digital Audio Grew 10% In 2025",
+          "url": "https://rbr.com/iab-digital-audio-grew-10-in-2025/"
+        },
+        {
+          "title": "Libsyn: Podcast Statistics 2026",
+          "url": "https://libsyn.com/blog/podcast-statistics-2026-listeners-downloads-ad-spend-and-industry-growth/"
+        },
+        {
+          "title": "Podbean: The Rise of Video Podcasting: Statistics and Trends 2026",
+          "url": "https://blog.podbean.com/video-podcast-statistics-2026/"
+        }
+      ]
+    },
+    {
+      "title": "Schema markup for AI search (GEO)",
+      "kinds": [
+        "product to sell",
+        "watch"
+      ],
+      "signal": "Fact: JSON-LD appeared as a collector watch item with two weeks of persistence. Fact: Google's guide to generative AI features, updated December 2, 2026, says no special schema.org markup is needed for AI search, that Google Search does not use llms.txt files, that optimizing for AI search is still SEO, and urges caution with third party AEO and GEO services. Fact: one GEO tool overview counts more than 30 GEO platforms, including Profound, Otterly, Peec AI and Semrush's AI toolkit.",
+      "what_is_happening": "A large industry is selling generative engine optimization: schema markup, llms.txt files and content rewrites meant to get brands cited by ChatGPT, Perplexity and Google AI Overviews. Google has now said plainly that most of these tactics are unnecessary for its products.",
+      "why": "Fact: AI answers are taking clicks from ordinary search, which makes businesses anxious about visibility. Interpretation: the studies used to sell GEO are mostly correlations from vendors with no stated sample sizes; one controlled test (OtterlyAI) found schema did not move AI brand mentions. Bias note: three of the four non Google sources here sell SEO or GEO services.",
+      "product_angle": "A schema or GEO service for therapists and small practices would sell on fear, but Google's own guidance undercuts it and dozens of tools already compete. Eddie's own sites should keep basic structured data for ordinary rich results, which is a one afternoon task, not a business.",
+      "investing_angle": "Minimal. Semrush (SEMR) and other SEO tool vendors market GEO features, but this is a small slice of their revenue. No clear exposure worth tracking.",
+      "case_against": "This is the case for skipping: Google says special markup is not needed, the evidence for AI citation gains is weak and conflicting, and the market is saturated with tools. The best argument for it is that ChatGPT and Perplexity are not Google, and some tests suggest they read structured data, but those tests disagree with each other.",
+      "verdict": "skip",
+      "confidence": "medium",
+      "time_horizon": "now",
+      "sources": [
+        {
+          "title": "Google Search Central: Optimizing your website for generative AI features on Google Search",
+          "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+        },
+        {
+          "title": "eCorpIT: Structured data 2026: 25 rich results, no AI boost",
+          "url": "https://ecorpit.com/structured-data-json-ld-ai-search-citations-2026/"
+        },
+        {
+          "title": "KOZEC.ai: Structured Data for AI Search Visibility: 2026 Evidence",
+          "url": "https://kozec.ai/structured-data-ai-search-visibility/"
+        },
+        {
+          "title": "OCXLY: Generative Engine Optimization (GEO) tools",
+          "url": "https://ocxly.com/geo-tools.html"
+        }
+      ]
+    }
+  ]
+}
